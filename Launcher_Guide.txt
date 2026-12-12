@@ -1,0 +1,55 @@
+PROJECT 15 - WINDOWS INTERVIEW LAUNCHER
+=======================================
+Prerequisite: the existing verified Project 15 environment, Ubuntu-24.04, native
+Docker Engine, the frozen artifacts, and existing continuous live implementation.
+No package installation, Docker Desktop, administrator PowerShell or permanent
+execution policy changes are needed. The launcher uses root inside the existing
+WSL distribution to operate Docker; it does not change default users or groups.
+
+ONE-TIME UPGRADE
+Stop any manually started Streamlit terminal with Ctrl+C and confirm the previous
+continuous run has completed. Extract this ZIP into the project ROOT. Allow the
+two existing files (python/continuous_publish.py and pages/2_Continuous_Live.py)
+to be replaced. Preserve all output data and checkpoints.
+
+EVERY DEMONSTRATION
+Double-click Start_Dashboard.bat. Keep its console open. It starts the existing
+Docker/Kafka services in Ubuntu, starts Streamlit, creates an isolated run and
+starts Spark and the Windows producer. The browser opens to Continuous Live.
+If navigation opens the main page, choose Continuous Live in the sidebar.
+Click Start continuous feed when ready. Pause feed keeps the producer and Spark
+alive; acknowledged in-flight events can still reach the dashboard. Once paused
+and drained, totals stay fixed. Resume continues the same run. Stop & drain
+terminates that run cleanly, preserving the snapshot, Kafka offsets and native
+checkpoint. Restart new demonstration creates a new run and starts publishing
+automatically when ready. Close launcher (after a completed run) closes the UI
+server and launcher, leaving shared Kafka running. Ctrl+C in the launcher
+console requests a graceful drain before closing. Avoid closing the console by
+its X while a run is active. Do not run other producers simultaneously.
+
+FIRST RUNTIME TEST
+Start, pause after ~100 transactions, wait until the producer acknowledges the
+pause and two refreshes show steady totals, then resume. Wait for an alert and
+at least one further snapshot after the alert (450+ events is a practical target,
+not a guarantee), then Stop & drain. Double-click Verify_Continuous_Run.bat while
+the completed dashboard remains open. The existing live QA requires changing
+observations, alerts and final snapshot in the same browser session; short runs
+may be technically valid but cannot satisfy this demonstration-specific QA.
+After verification, click Restart new demonstration; confirm a different run ID
+and increasing counts from zero. Stop and optionally verify the second run too.
+The verification script reads the CURRENT run, so verify before restarting.
+
+FAILURE HANDLING
+Port 8501 must be free. The launcher rejects an unfinished or failed prior run
+and does not delete, reset or overwrite any previous run. If there is an error,
+share the launcher console and logs under output/launcher/logs/<launcher-id>/.
+Do not reinitialize a failed run or delete its checkpoints. The supervisor only
+attempts to stop its own named Spark container on failure. Shared Kafka is not
+stopped. This is a local demonstration with exclusive control of the source
+partition, not a multi-user production deployment. Retained online state is
+bounded; cumulative business metrics and previous completed run evidence remain.
+
+VERIFICATION LIMITS
+Python code, controller tests, shell syntax and existing analytical regression
+were tested on a reference Linux runtime; actual Windows batch/WSL process
+startup, browser navigation, pause/resume and restart require laptop validation.

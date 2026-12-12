@@ -1,0 +1,85 @@
+{
+  "numeric_reconciliation": {
+    "relative_tolerance": 1e-12,
+    "absolute_tolerance": 1e-12,
+    "gold": {
+      "rows": 178,
+      "tolerated_fields": 0,
+      "max_absolute_difference_by_field": {}
+    },
+    "scores": {
+      "rows": 594,
+      "tolerated_fields": 52,
+      "max_absolute_difference_by_field": {
+        "anomaly_score": 2.220446049250313e-16,
+        "baseline_std": 3.725290298461914e-09
+      }
+    },
+    "alerts": {
+      "rows": 11,
+      "tolerated_fields": 0,
+      "max_absolute_difference_by_field": {}
+    }
+  },
+  "overall_status": "PASS",
+  "run_id": "6d1a9bf8d7494568b7c8b9f6eac647f8",
+  "policy_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+  "received": 527,
+  "finalized_gold_rows": 178,
+  "alerts": 11,
+  "metrics": {
+    "valid_orders": 527,
+    "successful_orders": 499,
+    "failed_orders": 28,
+    "ordered_quantity": 841,
+    "total_order_value_paise": 401215278,
+    "successful_value_paise": 390218551,
+    "failed_value_paise": 10996727
+  },
+  "generations": 22,
+  "observed_generations": 20,
+  "observed_counts": [
+    10,
+    35,
+    84,
+    108,
+    137,
+    161,
+    185,
+    210,
+    234,
+    259,
+    287,
+    312,
+    335,
+    360,
+    409,
+    437,
+    462,
+    486,
+    510,
+    527
+  ],
+  "snapshot_to_fragment_seconds": {
+    "count": 20,
+    "min_seconds": 0.100094,
+    "median_seconds": 4.9356795,
+    "max_seconds": 5.207193
+  },
+  "alert_creation_to_fragment_seconds": {
+    "count": 11,
+    "min_seconds": 4.862692,
+    "median_seconds": 4.993566,
+    "max_seconds": 5.139223
+  },
+  "finalization_trigger_production_to_alert_seconds": {
+    "count": 11,
+    "min_seconds": 2.066563,
+    "median_seconds": 4.145206,
+    "max_seconds": 5.665483
+  },
+  "measurement_note": "Actual wall-clock server-side observations; not browser paint or historical event-time duration. Final incomplete windows not force-flushed.",
+  "snapshot_sha256": "79ba2bd97df766e6bd83b20ec477f95108caf9fe0ee3ad0ed5b27c37d0c8fc40",
+  "complete_sha256": "07ade799085cfd4fc75f476ab04910f2da237111163378a26e020b65107b0eb6",
+  "publisher_sha256": "f062f4892e979e176ec365fff7f3fafd1afafaf0d4ef139239e2f3ecc9b157db"
+}

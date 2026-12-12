@@ -1,0 +1,16 @@
+{
+  "overall_status": "PASS",
+  "words": 2995,
+  "report_sha256": "3d3f87faf9f08bf152c2940eea69d23427190b20f5d91795ac6acac154074895",
+  "input_sha256": {
+    "output\\phase3_completion_report.json": "7379bf0b016819b006b1a98e132eb9da8efc9e6298700b157eb59d0ea7d0dd69",
+    "output\\phase4_completion_report.json": "e8db4e1b5d2e2df748156ddf84191191e483cbcfe7b7a1af3d3e5ad33a6f70a5",
+    "output\\business_impact\\business_impact_report.json": "3a4a06df6a642bfafd8680ce330d84ec7ac6c26584c26c5ad1979b651757e98f",
+    "output\\evaluation\\heldout_anomaly_evaluation.json": "b2c219d71d1d706edda1f51166715c32fc2966381bc55fcf444312886c1eb20e",
+    "output\\evaluation\\anomaly_policy_freeze.json": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+    "output\\alerts\\7d5812a65dcf4f8b9463295b79d0ac0a\\monitoring_snapshot.json": "0d77f364072675f44a6305103ec82b5d237c0c2909cc29c2ff82ff4da5600b4e"
+  },
+  "incident_count": 6,
+  "missed_observation_count": 7,
+  "segment_count": 17
+}

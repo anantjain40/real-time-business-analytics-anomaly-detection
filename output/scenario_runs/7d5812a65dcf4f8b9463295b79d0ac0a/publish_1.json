@@ -1,0 +1,915 @@
+{
+  "overall_status": "PASS",
+  "run_id": "7d5812a65dcf4f8b9463295b79d0ac0a",
+  "stage": 1,
+  "planned": 100,
+  "acknowledged": 100,
+  "receipts": [
+    {
+      "partition": 1,
+      "offset": 53,
+      "payload_sha256": "65f6fac55b4f142bae96e30511611c43f560323f0bce971edcd1ddc21d277b8a",
+      "key": "ORD-000001",
+      "kind": "business",
+      "source_row_number": 1,
+      "ack_latency_ms": 233.17690000112634
+    },
+    {
+      "partition": 0,
+      "offset": 47,
+      "payload_sha256": "4fdd37eca42c7811cc09b9890a9e0a6102174c856dfbeae44bd4b8cf32f6ccfc",
+      "key": "ORD-000002",
+      "kind": "business",
+      "source_row_number": 2,
+      "ack_latency_ms": 32.65749999991385
+    },
+    {
+      "partition": 1,
+      "offset": 54,
+      "payload_sha256": "812856f26c973b0f368239c4d663a12209c1e20202ff666800bd69aeac694ec4",
+      "key": "ORD-000003",
+      "kind": "business",
+      "source_row_number": 3,
+      "ack_latency_ms": 15.920899997581728
+    },
+    {
+      "partition": 0,
+      "offset": 48,
+      "payload_sha256": "86237d210ed783a1fc3f8fca9fef3e50b65a08b95ec6340e800e441cf85738bd",
+      "key": "ORD-000004",
+      "kind": "business",
+      "source_row_number": 4,
+      "ack_latency_ms": 13.579500002379064
+    },
+    {
+      "partition": 1,
+      "offset": 55,
+      "payload_sha256": "cc89b26b41dfb3c41a83ed3175238a82928452275f0b8547b4fc53c3597afa50",
+      "key": "ORD-000005",
+      "kind": "business",
+      "source_row_number": 5,
+      "ack_latency_ms": 63.63750000309665
+    },
+    {
+      "partition": 1,
+      "offset": 56,
+      "payload_sha256": "9b9e90a2f3aee22ce12e515924f26427ddfcbc65fc6f647ff922f54b6e28b5f2",
+      "key": "ORD-000006",
+      "kind": "business",
+      "source_row_number": 6,
+      "ack_latency_ms": 16.471399998408742
+    },
+    {
+      "partition": 0,
+      "offset": 49,
+      "payload_sha256": "04646dd0326bbf340af02f901aa1e88c01ed25ff52623f084233b2bb75771de2",
+      "key": "ORD-000007",
+      "kind": "business",
+      "source_row_number": 7,
+      "ack_latency_ms": 14.459800004260615
+    },
+    {
+      "partition": 0,
+      "offset": 50,
+      "payload_sha256": "be11b01482321b9166f84b95e782409e7d576e0f172ebe74a5286af64e7eeb55",
+      "key": "ORD-000008",
+      "kind": "business",
+      "source_row_number": 8,
+      "ack_latency_ms": 70.09039999684319
+    },
+    {
+      "partition": 1,
+      "offset": 57,
+      "payload_sha256": "75163911f5c98a415d8bc4015b31b5158c70f05ae8762776c94b445e45c60386",
+      "key": "ORD-000009",
+      "kind": "business",
+      "source_row_number": 9,
+      "ack_latency_ms": 10.625900002196431
+    },
+    {
+      "partition": 0,
+      "offset": 51,
+      "payload_sha256": "34ba64016ec2f9e61e433072a572fbb24cedcbe3a8dee9226b26bc69a993c061",
+      "key": "ORD-000010",
+      "kind": "business",
+      "source_row_number": 10,
+      "ack_latency_ms": 6.702300001052208
+    },
+    {
+      "partition": 1,
+      "offset": 58,
+      "payload_sha256": "e51804a29ecbd342dc791c151d21520f08a9d84884df499a761bf9c32e9101c1",
+      "key": "ORD-000011",
+      "kind": "business",
+      "source_row_number": 11,
+      "ack_latency_ms": 9.229300005245022
+    },
+    {
+      "partition": 1,
+      "offset": 59,
+      "payload_sha256": "7a44d051225cd3b20865328b7babb6088f57c4a581eecd7f7c07ae99cd0262ea",
+      "key": "ORD-000012",
+      "kind": "business",
+      "source_row_number": 12,
+      "ack_latency_ms": 6.993099996179808
+    },
+    {
+      "partition": 0,
+      "offset": 52,
+      "payload_sha256": "d9089e03b7b4044a3af39efc58fac678dc6cba508212d89c6e30e51d138e0c2e",
+      "key": "ORD-000013",
+      "kind": "business",
+      "source_row_number": 13,
+      "ack_latency_ms": 15.951499997754581
+    },
+    {
+      "partition": 1,
+      "offset": 60,
+      "payload_sha256": "c712bb446881bfa64997840becae2a0629f5e2399fbfd22b4638ae88a6b26a3f",
+      "key": "ORD-000014",
+      "kind": "business",
+      "source_row_number": 14,
+      "ack_latency_ms": 7.665700002689846
+    },
+    {
+      "partition": 0,
+      "offset": 53,
+      "payload_sha256": "90e137f0e8e69a99957e391c330957ecf83ef52f7bd2915ee27d51ab70def8f0",
+      "key": "ORD-000015",
+      "kind": "business",
+      "source_row_number": 15,
+      "ack_latency_ms": 8.394100004807115
+    },
+    {
+      "partition": 1,
+      "offset": 61,
+      "payload_sha256": "899ad6cf332013f7352e1cd0b18b160722776a47b17d3dbb35f05d5c29dae05f",
+      "key": "ORD-000016",
+      "kind": "business",
+      "source_row_number": 16,
+      "ack_latency_ms": 6.3563000003341585
+    },
+    {
+      "partition": 1,
+      "offset": 62,
+      "payload_sha256": "d48c3c25f38f423f23218d08bcffee5b7c1d5a60615e29b62d9dbcde60f5aa9b",
+      "key": "ORD-000017",
+      "kind": "business",
+      "source_row_number": 17,
+      "ack_latency_ms": 8.669599999848288
+    },
+    {
+      "partition": 0,
+      "offset": 54,
+      "payload_sha256": "b4430dd5864362491b70da6c92f85b0022c2520c336ac66269583d5964376896",
+      "key": "ORD-000018",
+      "kind": "business",
+      "source_row_number": 18,
+      "ack_latency_ms": 12.471900001401082
+    },
+    {
+      "partition": 0,
+      "offset": 55,
+      "payload_sha256": "8534f33329bdcbdd2a60b45c87a9e1875b0a4a20b61a97d1e08dd16fa4ffedd2",
+      "key": "ORD-000019",
+      "kind": "business",
+      "source_row_number": 19,
+      "ack_latency_ms": 14.180599995597731
+    },
+    {
+      "partition": 1,
+      "offset": 63,
+      "payload_sha256": "87830b282be78a8f944516a0eb6da5ac197af0d87a4881eeb7b6b00866f34d75",
+      "key": "ORD-000020",
+      "kind": "business",
+      "source_row_number": 20,
+      "ack_latency_ms": 11.443699993833434
+    },
+    {
+      "partition": 0,
+      "offset": 56,
+      "payload_sha256": "697f993b2e3e5356fb7af7374cd9b04d8097c5422fbd787cc86516831651b719",
+      "key": "ORD-000021",
+      "kind": "business",
+      "source_row_number": 21,
+      "ack_latency_ms": 8.682399995450396
+    },
+    {
+      "partition": 1,
+      "offset": 64,
+      "payload_sha256": "cdc91f92768be1f97ae40fe03379f316a22ac6c538eb3c3bb03b8e19de6c2373",
+      "key": "ORD-000022",
+      "kind": "business",
+      "source_row_number": 22,
+      "ack_latency_ms": 12.471100002585445
+    },
+    {
+      "partition": 0,
+      "offset": 57,
+      "payload_sha256": "a18bd37859a0bf25869d1271cebbfac2f9bf86e70370b234a1ec438ec3575618",
+      "key": "ORD-000023",
+      "kind": "business",
+      "source_row_number": 23,
+      "ack_latency_ms": 11.196999999810942
+    },
+    {
+      "partition": 0,
+      "offset": 58,
+      "payload_sha256": "722bc936298557c695c02c6be0938450a97956c7df9eb7571188a0afb0f2b59a",
+      "key": "ORD-000024",
+      "kind": "business",
+      "source_row_number": 24,
+      "ack_latency_ms": 12.643499998375773
+    },
+    {
+      "partition": 0,
+      "offset": 59,
+      "payload_sha256": "59c88abae95427f179e534bb3b91645cf0e0cd5c397a0fdab9d6f2822d30738c",
+      "key": "ORD-000025",
+      "kind": "business",
+      "source_row_number": 25,
+      "ack_latency_ms": 5.41529999463819
+    },
+    {
+      "partition": 0,
+      "offset": 60,
+      "payload_sha256": "f62231d65548d4bce516e21b4b20a8cb62ccd5a8b52ea772bd990b83939992f7",
+      "key": "ORD-000026",
+      "kind": "business",
+      "source_row_number": 26,
+      "ack_latency_ms": 10.618499996780884
+    },
+    {
+      "partition": 1,
+      "offset": 65,
+      "payload_sha256": "bd6c1f269a3b5c180263f3114b93503f849327344b5aba3e814f9d3b91e01dd6",
+      "key": "ORD-000027",
+      "kind": "business",
+      "source_row_number": 27,
+      "ack_latency_ms": 8.789599996816833
+    },
+    {
+      "partition": 0,
+      "offset": 61,
+      "payload_sha256": "afa664892766ac83b4d113f5d15d24f71cb2711618974364fab6fc556576c023",
+      "key": "ORD-000028",
+      "kind": "business",
+      "source_row_number": 28,
+      "ack_latency_ms": 9.890300003462471
+    },
+    {
+      "partition": 1,
+      "offset": 66,
+      "payload_sha256": "6e3d765a3df387373cdb6c01fa2906aa7b06fbdc8218695eea483ddc35130ea4",
+      "key": "ORD-000029",
+      "kind": "business",
+      "source_row_number": 29,
+      "ack_latency_ms": 7.660300005227327
+    },
+    {
+      "partition": 1,
+      "offset": 67,
+      "payload_sha256": "3f74f8b26344d30e00f35354e7fba392c3c2c0554761bf78e144f452f79b3635",
+      "key": "ORD-000030",
+      "kind": "business",
+      "source_row_number": 30,
+      "ack_latency_ms": 7.72059999871999
+    },
+    {
+      "partition": 1,
+      "offset": 68,
+      "payload_sha256": "fae38148946bcbe19f3fd7060fa16bb826a3e650dbf3e81db045a45ac0e38082",
+      "key": "ORD-000031",
+      "kind": "business",
+      "source_row_number": 31,
+      "ack_latency_ms": 7.549599999038037
+    },
+    {
+      "partition": 1,
+      "offset": 69,
+      "payload_sha256": "cdf3829e9c3541f0d4a7566064cc3ea3bb51013e145694aa4421adb256560112",
+      "key": "ORD-000032",
+      "kind": "business",
+      "source_row_number": 32,
+      "ack_latency_ms": 8.5454000000027
+    },
+    {
+      "partition": 1,
+      "offset": 70,
+      "payload_sha256": "d6eb0773991b05ebd954a3ef307aef254d176f5d3854834aec013b4cd5cac5f9",
+      "key": "ORD-000033",
+      "kind": "business",
+      "source_row_number": 33,
+      "ack_latency_ms": 5.194400000618771
+    },
+    {
+      "partition": 1,
+      "offset": 71,
+      "payload_sha256": "d01f71a96467ce591a634baec9c123cdff4829091cd549da5a756441ebdbbf51",
+      "key": "ORD-000034",
+      "kind": "business",
+      "source_row_number": 34,
+      "ack_latency_ms": 6.9587999969371594
+    },
+    {
+      "partition": 1,
+      "offset": 72,
+      "payload_sha256": "f7e84291f94897b49a514c0cfd80dbacf5433ff9c5a0ff9eb61d104017611ede",
+      "key": "ORD-000035",
+      "kind": "business",
+      "source_row_number": 35,
+      "ack_latency_ms": 7.332399996812455
+    },
+    {
+      "partition": 1,
+      "offset": 73,
+      "payload_sha256": "c76182f4d8c18fbb0fa1c29ba34fb7cccaf3debf604dc902206e7b6ef39f6f0d",
+      "key": "ORD-000036",
+      "kind": "business",
+      "source_row_number": 36,
+      "ack_latency_ms": 5.078199996205512
+    },
+    {
+      "partition": 0,
+      "offset": 62,
+      "payload_sha256": "f1f81f75f4a8f236b708235f657e21c2fc5ce18ef01dfac909f5db8a5dff4364",
+      "key": "ORD-000037",
+      "kind": "business",
+      "source_row_number": 37,
+      "ack_latency_ms": 6.650499999523163
+    },
+    {
+      "partition": 0,
+      "offset": 63,
+      "payload_sha256": "63d81f8c02d9caff64cea4787665dadaa5b5ae7a145f12b5691ee21488c9b841",
+      "key": "ORD-000038",
+      "kind": "business",
+      "source_row_number": 38,
+      "ack_latency_ms": 5.36860000283923
+    },
+    {
+      "partition": 1,
+      "offset": 74,
+      "payload_sha256": "43a3826881a46d8851c1e976d0ab7ee2c8c760c2676791e6cfecfdb3a7312468",
+      "key": "ORD-000039",
+      "kind": "business",
+      "source_row_number": 39,
+      "ack_latency_ms": 5.768700000771787
+    },
+    {
+      "partition": 1,
+      "offset": 75,
+      "payload_sha256": "0ffe58651522ac7e40c6925a301cd3525471031d35b20431c0f7133c7545f386",
+      "key": "ORD-000040",
+      "kind": "business",
+      "source_row_number": 40,
+      "ack_latency_ms": 7.691200000408571
+    },
+    {
+      "partition": 1,
+      "offset": 76,
+      "payload_sha256": "5f10322aeb2714754e4e610b2175b4a8f93d6986a6e1e60e489255b37898e620",
+      "key": "ORD-000041",
+      "kind": "business",
+      "source_row_number": 41,
+      "ack_latency_ms": 29.19850000034785
+    },
+    {
+      "partition": 1,
+      "offset": 77,
+      "payload_sha256": "1a97c36870ecb8903272d1f9037b0a3dcb290708cc869f102dc7a3b58fdbbca0",
+      "key": "ORD-000042",
+      "kind": "business",
+      "source_row_number": 42,
+      "ack_latency_ms": 13.41379999939818
+    },
+    {
+      "partition": 0,
+      "offset": 64,
+      "payload_sha256": "069c5b746ac1d409b22e64cc10612bf3c6714d95b27bde9961b2d662ab70e003",
+      "key": "ORD-000043",
+      "kind": "business",
+      "source_row_number": 43,
+      "ack_latency_ms": 10.742999998910818
+    },
+    {
+      "partition": 0,
+      "offset": 65,
+      "payload_sha256": "e90ccaeaba243ed3ae64f9349c4150d47455ae664685b6a047f07406017890b0",
+      "key": "ORD-000044",
+      "kind": "business",
+      "source_row_number": 44,
+      "ack_latency_ms": 36.52240000519669
+    },
+    {
+      "partition": 1,
+      "offset": 78,
+      "payload_sha256": "a57dca175cf0418fadd75dfdc633e8814ec3a9ce041fe3a2a6b456effe74b7f8",
+      "key": "ORD-000045",
+      "kind": "business",
+      "source_row_number": 45,
+      "ack_latency_ms": 6.3309000033768825
+    },
+    {
+      "partition": 0,
+      "offset": 66,
+      "payload_sha256": "e3dcfa86402509aafa43cd444a93aeec84e79b2e5e99ba0a589c64141295c669",
+      "key": "ORD-000046",
+      "kind": "business",
+      "source_row_number": 46,
+      "ack_latency_ms": 8.499299998220522
+    },
+    {
+      "partition": 1,
+      "offset": 79,
+      "payload_sha256": "5b1d3b54389e6d76659efea728bb146da7ceb5800542b546215f57adabd81963",
+      "key": "ORD-000047",
+      "kind": "business",
+      "source_row_number": 47,
+      "ack_latency_ms": 8.643099994515069
+    },
+    {
+      "partition": 0,
+      "offset": 67,
+      "payload_sha256": "7419847e492c9c650365853257d749f4d20bbd044f72d3a35e92e23400789e7b",
+      "key": "ORD-000048",
+      "kind": "business",
+      "source_row_number": 48,
+      "ack_latency_ms": 13.073699999949895
+    },
+    {
+      "partition": 1,
+      "offset": 80,
+      "payload_sha256": "8f4f122ce68ed1ff4bd894926a0e0c8bee388a72883aee48cf5d8f7e3bcc2c12",
+      "key": "ORD-000049",
+      "kind": "business",
+      "source_row_number": 49,
+      "ack_latency_ms": 10.874200001126155
+    },
+    {
+      "partition": 1,
+      "offset": 81,
+      "payload_sha256": "b121f02f201774fcf9280a39be49a1146a4bfcf9f3a9074822f2825f0401eda5",
+      "key": "ORD-000050",
+      "kind": "business",
+      "source_row_number": 50,
+      "ack_latency_ms": 7.658700000320096
+    },
+    {
+      "partition": 1,
+      "offset": 82,
+      "payload_sha256": "51531bb94a42cabf8dc097952663b3bea36b666a54268ff540cf127d8ab8c6bf",
+      "key": "ORD-000051",
+      "kind": "business",
+      "source_row_number": 51,
+      "ack_latency_ms": 6.2254000004031695
+    },
+    {
+      "partition": 0,
+      "offset": 68,
+      "payload_sha256": "c02e6f2fd2367e31b871653351cf52978829472676f100a2a88b59455c6264bf",
+      "key": "ORD-000052",
+      "kind": "business",
+      "source_row_number": 52,
+      "ack_latency_ms": 9.68000000284519
+    },
+    {
+      "partition": 0,
+      "offset": 69,
+      "payload_sha256": "0cdae6bb5ad13c74de98b36abd0c6db8f4d3b95899f7f99b592a806e2b4a6a94",
+      "key": "ORD-000053",
+      "kind": "business",
+      "source_row_number": 53,
+      "ack_latency_ms": 7.102700001269113
+    },
+    {
+      "partition": 1,
+      "offset": 83,
+      "payload_sha256": "b97ab290e43542842d44e605b3dd627138b8f765ecc66fda8fe01a65bf8fc266",
+      "key": "ORD-000054",
+      "kind": "business",
+      "source_row_number": 54,
+      "ack_latency_ms": 6.79390000004787
+    },
+    {
+      "partition": 0,
+      "offset": 70,
+      "payload_sha256": "d430ced58571c30b4e3c5b71bf481212a5a9f8c127c3f77b0dd106173dcd4c2b",
+      "key": "ORD-000055",
+      "kind": "business",
+      "source_row_number": 55,
+      "ack_latency_ms": 5.607799997960683
+    },
+    {
+      "partition": 1,
+      "offset": 84,
+      "payload_sha256": "eebef8eff6a9d40697dff78fe32993eb04f76682fcc1d54240a06a4e85a33ae3",
+      "key": "ORD-000056",
+      "kind": "business",
+      "source_row_number": 56,
+      "ack_latency_ms": 7.9849000030662864
+    },
+    {
+      "partition": 0,
+      "offset": 71,
+      "payload_sha256": "99c5b19532cf2a5b6e584fe56a400ace744e40d0ee63017f37f8c081405eb40c",
+      "key": "ORD-000057",
+      "kind": "business",
+      "source_row_number": 57,
+      "ack_latency_ms": 8.32579999405425
+    },
+    {
+      "partition": 1,
+      "offset": 85,
+      "payload_sha256": "1ab62d67cad827f56ea97dfa25fb68d1eabb287885c9fc6157df9e42506d1488",
+      "key": "ORD-000058",
+      "kind": "business",
+      "source_row_number": 58,
+      "ack_latency_ms": 8.461699995677918
+    },
+    {
+      "partition": 1,
+      "offset": 86,
+      "payload_sha256": "27f568ec6755f01055d5109ed2a1b49405bcc15fcaa23d402156e8b9b06e181e",
+      "key": "ORD-000059",
+      "kind": "business",
+      "source_row_number": 59,
+      "ack_latency_ms": 5.575799994403496
+    },
+    {
+      "partition": 0,
+      "offset": 72,
+      "payload_sha256": "d234e53e5e1b2f570cd6dddd4aef502b6b72a2b953e48af32d34a3dcaa952183",
+      "key": "ORD-000060",
+      "kind": "business",
+      "source_row_number": 60,
+      "ack_latency_ms": 6.375600001774728
+    },
+    {
+      "partition": 0,
+      "offset": 73,
+      "payload_sha256": "86443e4dd320a8d34022f9f4fffb76d16eb77ffddbdaa001c46f7954eebf777b",
+      "key": "ORD-000061",
+      "kind": "business",
+      "source_row_number": 61,
+      "ack_latency_ms": 8.412099996348843
+    },
+    {
+      "partition": 0,
+      "offset": 74,
+      "payload_sha256": "d9c053ce8ece6f75a5001888c833c77139039f1cbd49a474fae6d32abf1c3285",
+      "key": "ORD-000062",
+      "kind": "business",
+      "source_row_number": 62,
+      "ack_latency_ms": 6.6174999956274405
+    },
+    {
+      "partition": 0,
+      "offset": 75,
+      "payload_sha256": "8a2739a768044f6cc1e8eaa821a1df3d70f30901e3896f32cd0dca3c9aad820b",
+      "key": "ORD-000063",
+      "kind": "business",
+      "source_row_number": 63,
+      "ack_latency_ms": 5.018000003474299
+    },
+    {
+      "partition": 0,
+      "offset": 76,
+      "payload_sha256": "f184c2b2451f1a92a0e62a8349848258c1c0ffa93186ff8a883ca43a9f09521d",
+      "key": "ORD-000064",
+      "kind": "business",
+      "source_row_number": 64,
+      "ack_latency_ms": 7.223900000099093
+    },
+    {
+      "partition": 1,
+      "offset": 87,
+      "payload_sha256": "0e0fd492cfdb5c3712604b38d30c6015494e54bf00849f5e4c475c03e72e1491",
+      "key": "ORD-000065",
+      "kind": "business",
+      "source_row_number": 65,
+      "ack_latency_ms": 8.672199997818097
+    },
+    {
+      "partition": 0,
+      "offset": 77,
+      "payload_sha256": "9f05fd2bc8bbcf3211c26e94a114b7bbda334a5eb24c8f7e3fdc82c64929a651",
+      "key": "ORD-000066",
+      "kind": "business",
+      "source_row_number": 66,
+      "ack_latency_ms": 5.8540999962133355
+    },
+    {
+      "partition": 1,
+      "offset": 88,
+      "payload_sha256": "545f14688f1228d735469d415cd4a3500354703324943f699280aba6b7f94d2d",
+      "key": "ORD-000067",
+      "kind": "business",
+      "source_row_number": 67,
+      "ack_latency_ms": 5.712999998650048
+    },
+    {
+      "partition": 1,
+      "offset": 89,
+      "payload_sha256": "cb25af887f759b23ac6a4b2dc663317f9f629715edc1cd8982b55f852c09a921",
+      "key": "ORD-000068",
+      "kind": "business",
+      "source_row_number": 68,
+      "ack_latency_ms": 6.1161999983596615
+    },
+    {
+      "partition": 0,
+      "offset": 78,
+      "payload_sha256": "3226a9ae5072a4561e2b85bfa3157fc1d5a58e9962542f8c49f93710d0f17353",
+      "key": "ORD-000069",
+      "kind": "business",
+      "source_row_number": 69,
+      "ack_latency_ms": 4.647199995815754
+    },
+    {
+      "partition": 1,
+      "offset": 90,
+      "payload_sha256": "5c11ea0ca933bc64197eeb126b6af83d4a7a6acb76e87c3a3bf84a04ca46db5e",
+      "key": "ORD-000070",
+      "kind": "business",
+      "source_row_number": 70,
+      "ack_latency_ms": 4.618200000550132
+    },
+    {
+      "partition": 0,
+      "offset": 79,
+      "payload_sha256": "59f8f1df88b2568a7c7ab59e1d137a93288c7d9f21f5ebf51a8bd62621fa286f",
+      "key": "ORD-000071",
+      "kind": "business",
+      "source_row_number": 71,
+      "ack_latency_ms": 4.8830000014277175
+    },
+    {
+      "partition": 0,
+      "offset": 80,
+      "payload_sha256": "95d772f9be024b3b7d96634bd68606079489932d3b5f5e943b269ed70b4aa8e9",
+      "key": "ORD-000072",
+      "kind": "business",
+      "source_row_number": 72,
+      "ack_latency_ms": 4.150599997956306
+    },
+    {
+      "partition": 1,
+      "offset": 91,
+      "payload_sha256": "dbfab6783e1bcc81e19eafd53aec656f6cc73129f00d15f4f425461eea0d0321",
+      "key": "ORD-000073",
+      "kind": "business",
+      "source_row_number": 73,
+      "ack_latency_ms": 5.298800002492499
+    },
+    {
+      "partition": 1,
+      "offset": 92,
+      "payload_sha256": "450d9731c572e5d780dcfa418b7934b08a361107546a8988a3841f9df7221fa6",
+      "key": "ORD-000074",
+      "kind": "business",
+      "source_row_number": 74,
+      "ack_latency_ms": 6.823999996413477
+    },
+    {
+      "partition": 0,
+      "offset": 81,
+      "payload_sha256": "954ee18c7a1997a4617dc560aac01b4d9f37e39c32b8fccebf5fe4cf41ad8757",
+      "key": "ORD-000075",
+      "kind": "business",
+      "source_row_number": 75,
+      "ack_latency_ms": 4.622800006472971
+    },
+    {
+      "partition": 1,
+      "offset": 93,
+      "payload_sha256": "96f8f64a598752320a9add30f10e68a7170fdce36bf4a8a65de966da8dff7dd9",
+      "key": "ORD-000076",
+      "kind": "business",
+      "source_row_number": 76,
+      "ack_latency_ms": 8.868899996741675
+    },
+    {
+      "partition": 0,
+      "offset": 82,
+      "payload_sha256": "e3f55ee1b71b86d676a0aea9a90031d2ccfaa29ff0383d1fb995c3d327c82ff7",
+      "key": "ORD-000077",
+      "kind": "business",
+      "source_row_number": 77,
+      "ack_latency_ms": 7.106299999577459
+    },
+    {
+      "partition": 1,
+      "offset": 94,
+      "payload_sha256": "28fca494acae06fdb297237d2ec9e3aaeefac02e41b8dbd85f41dede3e225a2d",
+      "key": "ORD-000078",
+      "kind": "business",
+      "source_row_number": 78,
+      "ack_latency_ms": 4.437700001290068
+    },
+    {
+      "partition": 0,
+      "offset": 83,
+      "payload_sha256": "322bd96845b99892ffea49f9cf366bcfd84857f7f9b5f8937fe1345260476b53",
+      "key": "ORD-000079",
+      "kind": "business",
+      "source_row_number": 79,
+      "ack_latency_ms": 5.680499998561572
+    },
+    {
+      "partition": 1,
+      "offset": 95,
+      "payload_sha256": "806a371db28998106e3dbfbd9ceb2aa8af9cdb3ffd22e475cc745596f9e033c4",
+      "key": "ORD-000080",
+      "kind": "business",
+      "source_row_number": 80,
+      "ack_latency_ms": 5.2104999995208345
+    },
+    {
+      "partition": 1,
+      "offset": 96,
+      "payload_sha256": "8937202b8052571bd658440343dae7bf4af0b2839390e542e6be96cdb608f76a",
+      "key": "ORD-000081",
+      "kind": "business",
+      "source_row_number": 81,
+      "ack_latency_ms": 4.0793000007397495
+    },
+    {
+      "partition": 0,
+      "offset": 84,
+      "payload_sha256": "c9056ea998f7fadb2e9a031b0e1c596740e16703168c887a6fdb7a8b8b16afed",
+      "key": "ORD-000082",
+      "kind": "business",
+      "source_row_number": 82,
+      "ack_latency_ms": 8.396600002015475
+    },
+    {
+      "partition": 1,
+      "offset": 97,
+      "payload_sha256": "b447b0340a14b8005a38b72b026042e1559eee9ab88c1f9f143fcb305086e959",
+      "key": "ORD-000083",
+      "kind": "business",
+      "source_row_number": 83,
+      "ack_latency_ms": 8.4631999998237
+    },
+    {
+      "partition": 1,
+      "offset": 98,
+      "payload_sha256": "8e3e776d465b7244ce3d7ee56d807ab03a3de2a45454e387c270ad1e3733cbf2",
+      "key": "ORD-000084",
+      "kind": "business",
+      "source_row_number": 84,
+      "ack_latency_ms": 8.513799999491312
+    },
+    {
+      "partition": 1,
+      "offset": 99,
+      "payload_sha256": "072771d14082a1c23e41cafe87975e2aa2cdf787dce294765013b10ab49dd62f",
+      "key": "ORD-000085",
+      "kind": "business",
+      "source_row_number": 85,
+      "ack_latency_ms": 9.782799999811687
+    },
+    {
+      "partition": 0,
+      "offset": 85,
+      "payload_sha256": "bab92207156ebdfa31252c9afe6c70185da4ebcd6042cb001c0ec533944e5c35",
+      "key": "ORD-000086",
+      "kind": "business",
+      "source_row_number": 86,
+      "ack_latency_ms": 9.693799998785835
+    },
+    {
+      "partition": 0,
+      "offset": 86,
+      "payload_sha256": "7ee3f904d1436cc7c88139b469ea8e68d07f8fc16dc6b50d705f176e810e8f2c",
+      "key": "ORD-000087",
+      "kind": "business",
+      "source_row_number": 87,
+      "ack_latency_ms": 9.812399999646004
+    },
+    {
+      "partition": 1,
+      "offset": 100,
+      "payload_sha256": "b7ebb0e904e352097f9ad7a5366b27b3de77ade4b608a3740741d60c0ba08dee",
+      "key": "ORD-000088",
+      "kind": "business",
+      "source_row_number": 88,
+      "ack_latency_ms": 9.028200001921505
+    },
+    {
+      "partition": 0,
+      "offset": 87,
+      "payload_sha256": "7dd220c08ac2240c96b5a2d4416f90fd2e85e10194a41fbac70604ef08b87b80",
+      "key": "ORD-000089",
+      "kind": "business",
+      "source_row_number": 89,
+      "ack_latency_ms": 9.63890000275569
+    },
+    {
+      "partition": 0,
+      "offset": 88,
+      "payload_sha256": "c03eda9ee5765dc6b346459fd207661945be2427bdd6938529994cd158bfc989",
+      "key": "ORD-000090",
+      "kind": "business",
+      "source_row_number": 90,
+      "ack_latency_ms": 10.000200003560167
+    },
+    {
+      "partition": 0,
+      "offset": 89,
+      "payload_sha256": "6071e8db832900e2984078bcbd78348a1d1789658d96fa5d51d729b55abea33c",
+      "key": "ORD-000091",
+      "kind": "business",
+      "source_row_number": 91,
+      "ack_latency_ms": 9.195700004056562
+    },
+    {
+      "partition": 0,
+      "offset": 90,
+      "payload_sha256": "a8df07ca541ddb944024e9c6f7cfc9e2403e9f40a7a2ae2480a4cfc5329048b5",
+      "key": "ORD-000092",
+      "kind": "business",
+      "source_row_number": 92,
+      "ack_latency_ms": 10.729699999501463
+    },
+    {
+      "partition": 1,
+      "offset": 101,
+      "payload_sha256": "8675a55b2bdc3dce1b5b1e052db1c2136950ea0aa2acd864f65f538467dbeb77",
+      "key": "ORD-000093",
+      "kind": "business",
+      "source_row_number": 93,
+      "ack_latency_ms": 10.314700004528277
+    },
+    {
+      "partition": 1,
+      "offset": 102,
+      "payload_sha256": "9aa8658724b71c90c70c7c546c34d1879bb7d97d68b948659ae8c7f6d853fba0",
+      "key": "ORD-000094",
+      "kind": "business",
+      "source_row_number": 94,
+      "ack_latency_ms": 9.97069999721134
+    },
+    {
+      "partition": 0,
+      "offset": 91,
+      "payload_sha256": "1888b182b85ff9b5875e49c7cf92dce43811bdd6b6bd4e53fbd69dc205f3bd86",
+      "key": "ORD-000095",
+      "kind": "business",
+      "source_row_number": 95,
+      "ack_latency_ms": 13.220499997260049
+    },
+    {
+      "partition": 0,
+      "offset": 92,
+      "payload_sha256": "6ced9fc3ba16548781f93296dbf6cde1afc839ec5acab25b198d200d6b630690",
+      "key": "ORD-000096",
+      "kind": "business",
+      "source_row_number": 96,
+      "ack_latency_ms": 14.056300002266653
+    },
+    {
+      "partition": 1,
+      "offset": 103,
+      "payload_sha256": "d28aa736b46df960a7a4016102d9bd6f633e63584c3c858a6c36c1f7ecc158a5",
+      "key": "ORD-000097",
+      "kind": "business",
+      "source_row_number": 97,
+      "ack_latency_ms": 17.74660000228323
+    },
+    {
+      "partition": 1,
+      "offset": 104,
+      "payload_sha256": "73ebe545cd6c7348f1ad31b9cdab474c76c959e4a577cd4448f3593b1595d3cc",
+      "key": "ORD-000098",
+      "kind": "business",
+      "source_row_number": 98,
+      "ack_latency_ms": 13.745800002652686
+    },
+    {
+      "partition": 0,
+      "offset": 93,
+      "payload_sha256": "939477e2c6609439dafec6a8db6075dd6156a670ae6fbb5799392423cb4e5cbc",
+      "key": "ORD-000099",
+      "kind": "business",
+      "source_row_number": 99,
+      "ack_latency_ms": 13.56830000440823
+    },
+    {
+      "partition": 1,
+      "offset": 105,
+      "payload_sha256": "dc83631c35278e60b63f266a1cef8f3cd28500b44ae03f3c02c906975a299fe0",
+      "key": "ORD-000100",
+      "kind": "business",
+      "source_row_number": 100,
+      "ack_latency_ms": 50.7419999994454
+    }
+  ],
+  "plan_sha256": "2f203be54971e3166672012f2ab113bc3e142970411978431095054cdbd5e904",
+  "policy_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+  "target_rate": 20,
+  "elapsed_seconds": 5.045050900000206,
+  "effective_ack_rate": 19.821405567978694,
+  "error": null
+}

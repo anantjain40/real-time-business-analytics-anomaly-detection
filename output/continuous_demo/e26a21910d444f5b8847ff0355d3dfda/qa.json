@@ -1,0 +1,27 @@
+{
+  "overall_status": "PASS",
+  "run_id": "e26a21910d444f5b8847ff0355d3dfda",
+  "policy_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+  "received": 447,
+  "metrics": {
+    "valid_orders": 447,
+    "successful_orders": 410,
+    "failed_orders": 37,
+    "ordered_quantity": 728,
+    "total_order_value_paise": 396767362,
+    "successful_value_paise": 385814223,
+    "failed_value_paise": 10953139
+  },
+  "generations": 19,
+  "finalized_gold_rows": 126,
+  "alerts": 5,
+  "retained_gold_rows": 138,
+  "observed_generations": 19,
+  "snapshot_to_fragment_seconds": {
+    "min": 1.265421,
+    "median": 3.680435,
+    "max": 3.82907
+  },
+  "snapshot_sha256": "5c08f6d516d9cda6e80350fdf8d22855d250dce0d4a416bc05737ef52d5123d2",
+  "measurement_note": "Server-side observations, not browser paint; synthetic clock accelerated; final open windows not flushed"
+}

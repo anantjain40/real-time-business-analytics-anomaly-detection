@@ -1,0 +1,28 @@
+{
+  "run_id": "e26a21910d444f5b8847ff0355d3dfda",
+  "policy": {
+    "version": "frozen-v1",
+    "history": 20,
+    "min_history": 10,
+    "z_threshold": 3.5,
+    "critical_z": 4.0,
+    "spike_pct": 100.0,
+    "drop_pct": 50.0,
+    "min_mean_orders": 3.0,
+    "min_mean_value_paise": 100000,
+    "min_payment_orders": 10,
+    "min_failed_orders": 3,
+    "payment_absolute_pct": 20.0,
+    "payment_critical_pct": 25.0,
+    "payment_delta_pp": 10.0,
+    "variance_epsilon": 1e-09
+  },
+  "policy_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+  "topic": "sales-events",
+  "partition": 0,
+  "start_offset": 8038,
+  "event_start": 1797077700,
+  "rate": 5,
+  "limit": 999999,
+  "keep": 60
+}

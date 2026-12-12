@@ -1,0 +1,514 @@
+{
+  "source_sha256": "dba43ace7cac40937d03ac1af7824938d3b273004f77ff58a650c62cb8f88ce8",
+  "code_sha256": {
+    "anomaly_detection.py": "866bd1424e9f2e3e91b64626e47a69279a7140317328f40dab9f7c4301b63c64",
+    "gold_reference.py": "93686f1cbc30818ad09b33a7768c1e415d9701fccd5df784547ef5f4c9769921",
+    "anomaly_evaluation.py": "5a7a885413573656ea9e277e6ff12f0bce013d7a54cc3eeb195cdb5713c97703"
+  },
+  "policy": {
+    "version": "frozen-v1",
+    "history": 20,
+    "min_history": 10,
+    "z_threshold": 3.5,
+    "critical_z": 4.0,
+    "spike_pct": 100.0,
+    "drop_pct": 50.0,
+    "min_mean_orders": 3.0,
+    "min_mean_value_paise": 100000,
+    "min_payment_orders": 10,
+    "min_failed_orders": 3,
+    "payment_absolute_pct": 20.0,
+    "payment_critical_pct": 25.0,
+    "payment_delta_pp": 10.0,
+    "variance_epsilon": 1e-09
+  },
+  "development_plan": [
+    {
+      "id": "D1",
+      "split": "development",
+      "start": 1790935200,
+      "end": 1790936100,
+      "scope": "ALL",
+      "kind": "VALUE_SPIKE",
+      "intensity": 5,
+      "targets": {
+        "successful_value_paise": "SPIKE"
+      }
+    },
+    {
+      "id": "D2",
+      "split": "development",
+      "start": 1790949600,
+      "end": 1790950500,
+      "scope": "ALL",
+      "kind": "ORDER_DROP",
+      "intensity": 4,
+      "targets": {
+        "valid_orders": "DROP",
+        "successful_value_paise": "DROP"
+      }
+    },
+    {
+      "id": "D3",
+      "split": "development",
+      "start": 1790956800,
+      "end": 1790957700,
+      "scope": "ALL",
+      "kind": "PAYMENT_SURGE",
+      "intensity": 3,
+      "targets": {
+        "payment_failure_rate_pct": "SPIKE"
+      }
+    }
+  ],
+  "development_counts": {
+    "D1": {
+      "original_events": 45,
+      "modified_events": 41,
+      "retained_events": 45
+    },
+    "D2": {
+      "original_events": 39,
+      "retained_events": 11,
+      "removed_events": 28
+    },
+    "D3": {
+      "original_events": 52,
+      "retained_events": 52,
+      "modified_events": 32
+    }
+  },
+  "development_period": [
+    "2026-10-02T00:00:00+00:00",
+    "2026-10-04T00:00:00+00:00"
+  ],
+  "heldout_period": [
+    "2026-10-04T00:00:00+00:00",
+    "2026-10-06T00:00:00+00:00"
+  ],
+  "selection_rule": "Max all-label F1, then fewer FP, then listed order",
+  "candidates": [
+    {
+      "policy": {
+        "version": "dev-h12-z2.5",
+        "history": 12,
+        "min_history": 10,
+        "z_threshold": 2.5,
+        "critical_z": 4.0,
+        "spike_pct": 100.0,
+        "drop_pct": 50.0,
+        "min_mean_orders": 3.0,
+        "min_mean_value_paise": 100000,
+        "min_payment_orders": 10,
+        "min_failed_orders": 3,
+        "payment_absolute_pct": 20.0,
+        "payment_critical_pct": 25.0,
+        "payment_delta_pp": 10.0,
+        "variance_epsilon": 1e-09
+      },
+      "metrics": {
+        "population": 1728,
+        "eligible": 1433,
+        "suppressed": 295,
+        "labelled": 12,
+        "eligible_labelled": 12,
+        "alerts": 45,
+        "tp": 7,
+        "fp": 38,
+        "fn_all": 5,
+        "fn_eligible": 5,
+        "fn_suppressed": 0,
+        "tn": 1383,
+        "precision": 0.15555555555555556,
+        "recall_all": 0.5833333333333334,
+        "recall_eligible": 0.5833333333333334,
+        "f1_all": 0.24561403508771928,
+        "fpr_eligible": 0.02674173117522871,
+        "incident_detection_rate": 1.0,
+        "eligible_incident_detection_rate": 1.0,
+        "direction_mismatches": 0,
+        "duplicate_alerts": 0,
+        "alert_duplication_rate": 0.0,
+        "incidents": [
+          {
+            "id": "D1",
+            "kind": "VALUE_SPIKE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 2,
+            "direction_correct_windows": 2,
+            "first_detected_window_utc": "2026-10-02T10:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D2",
+            "kind": "ORDER_DROP",
+            "target_windows": 6,
+            "eligible_targets": 6,
+            "detected": true,
+            "matched_windows": 2,
+            "direction_correct_windows": 2,
+            "first_detected_window_utc": "2026-10-02T14:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D3",
+            "kind": "PAYMENT_SURGE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 3,
+            "direction_correct_windows": 3,
+            "first_detected_window_utc": "2026-10-02T16:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          }
+        ],
+        "status_counts": {
+          "NORMAL": 1388,
+          "INSUFFICIENT_CURRENT_VOLUME": 292,
+          "ALERT": 45,
+          "PARTIAL_OR_UNVERIFIED": 3
+        }
+      }
+    },
+    {
+      "policy": {
+        "version": "dev-h12-z3.0",
+        "history": 12,
+        "min_history": 10,
+        "z_threshold": 3.0,
+        "critical_z": 4.0,
+        "spike_pct": 100.0,
+        "drop_pct": 50.0,
+        "min_mean_orders": 3.0,
+        "min_mean_value_paise": 100000,
+        "min_payment_orders": 10,
+        "min_failed_orders": 3,
+        "payment_absolute_pct": 20.0,
+        "payment_critical_pct": 25.0,
+        "payment_delta_pp": 10.0,
+        "variance_epsilon": 1e-09
+      },
+      "metrics": {
+        "population": 1728,
+        "eligible": 1433,
+        "suppressed": 295,
+        "labelled": 12,
+        "eligible_labelled": 12,
+        "alerts": 29,
+        "tp": 6,
+        "fp": 23,
+        "fn_all": 6,
+        "fn_eligible": 6,
+        "fn_suppressed": 0,
+        "tn": 1398,
+        "precision": 0.20689655172413793,
+        "recall_all": 0.5,
+        "recall_eligible": 0.5,
+        "f1_all": 0.2926829268292683,
+        "fpr_eligible": 0.01618578465869106,
+        "incident_detection_rate": 1.0,
+        "eligible_incident_detection_rate": 1.0,
+        "direction_mismatches": 0,
+        "duplicate_alerts": 0,
+        "alert_duplication_rate": 0.0,
+        "incidents": [
+          {
+            "id": "D1",
+            "kind": "VALUE_SPIKE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 2,
+            "direction_correct_windows": 2,
+            "first_detected_window_utc": "2026-10-02T10:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D2",
+            "kind": "ORDER_DROP",
+            "target_windows": 6,
+            "eligible_targets": 6,
+            "detected": true,
+            "matched_windows": 1,
+            "direction_correct_windows": 1,
+            "first_detected_window_utc": "2026-10-02T14:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D3",
+            "kind": "PAYMENT_SURGE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 3,
+            "direction_correct_windows": 3,
+            "first_detected_window_utc": "2026-10-02T16:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          }
+        ],
+        "status_counts": {
+          "NORMAL": 1404,
+          "INSUFFICIENT_CURRENT_VOLUME": 292,
+          "ALERT": 29,
+          "PARTIAL_OR_UNVERIFIED": 3
+        }
+      }
+    },
+    {
+      "policy": {
+        "version": "dev-h20-z2.5",
+        "history": 20,
+        "min_history": 10,
+        "z_threshold": 2.5,
+        "critical_z": 4.0,
+        "spike_pct": 100.0,
+        "drop_pct": 50.0,
+        "min_mean_orders": 3.0,
+        "min_mean_value_paise": 100000,
+        "min_payment_orders": 10,
+        "min_failed_orders": 3,
+        "payment_absolute_pct": 20.0,
+        "payment_critical_pct": 25.0,
+        "payment_delta_pp": 10.0,
+        "variance_epsilon": 1e-09
+      },
+      "metrics": {
+        "population": 1728,
+        "eligible": 1433,
+        "suppressed": 295,
+        "labelled": 12,
+        "eligible_labelled": 12,
+        "alerts": 37,
+        "tp": 6,
+        "fp": 31,
+        "fn_all": 6,
+        "fn_eligible": 6,
+        "fn_suppressed": 0,
+        "tn": 1390,
+        "precision": 0.16216216216216217,
+        "recall_all": 0.5,
+        "recall_eligible": 0.5,
+        "f1_all": 0.24489795918367346,
+        "fpr_eligible": 0.021815622800844477,
+        "incident_detection_rate": 1.0,
+        "eligible_incident_detection_rate": 1.0,
+        "direction_mismatches": 0,
+        "duplicate_alerts": 0,
+        "alert_duplication_rate": 0.0,
+        "incidents": [
+          {
+            "id": "D1",
+            "kind": "VALUE_SPIKE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 2,
+            "direction_correct_windows": 2,
+            "first_detected_window_utc": "2026-10-02T10:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D2",
+            "kind": "ORDER_DROP",
+            "target_windows": 6,
+            "eligible_targets": 6,
+            "detected": true,
+            "matched_windows": 1,
+            "direction_correct_windows": 1,
+            "first_detected_window_utc": "2026-10-02T14:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D3",
+            "kind": "PAYMENT_SURGE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 3,
+            "direction_correct_windows": 3,
+            "first_detected_window_utc": "2026-10-02T16:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          }
+        ],
+        "status_counts": {
+          "NORMAL": 1396,
+          "INSUFFICIENT_CURRENT_VOLUME": 292,
+          "ALERT": 37,
+          "PARTIAL_OR_UNVERIFIED": 3
+        }
+      }
+    },
+    {
+      "policy": {
+        "version": "dev-h20-z3.0",
+        "history": 20,
+        "min_history": 10,
+        "z_threshold": 3.0,
+        "critical_z": 4.0,
+        "spike_pct": 100.0,
+        "drop_pct": 50.0,
+        "min_mean_orders": 3.0,
+        "min_mean_value_paise": 100000,
+        "min_payment_orders": 10,
+        "min_failed_orders": 3,
+        "payment_absolute_pct": 20.0,
+        "payment_critical_pct": 25.0,
+        "payment_delta_pp": 10.0,
+        "variance_epsilon": 1e-09
+      },
+      "metrics": {
+        "population": 1728,
+        "eligible": 1433,
+        "suppressed": 295,
+        "labelled": 12,
+        "eligible_labelled": 12,
+        "alerts": 27,
+        "tp": 6,
+        "fp": 21,
+        "fn_all": 6,
+        "fn_eligible": 6,
+        "fn_suppressed": 0,
+        "tn": 1400,
+        "precision": 0.2222222222222222,
+        "recall_all": 0.5,
+        "recall_eligible": 0.5,
+        "f1_all": 0.3076923076923077,
+        "fpr_eligible": 0.014778325123152709,
+        "incident_detection_rate": 1.0,
+        "eligible_incident_detection_rate": 1.0,
+        "direction_mismatches": 0,
+        "duplicate_alerts": 0,
+        "alert_duplication_rate": 0.0,
+        "incidents": [
+          {
+            "id": "D1",
+            "kind": "VALUE_SPIKE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 2,
+            "direction_correct_windows": 2,
+            "first_detected_window_utc": "2026-10-02T10:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D2",
+            "kind": "ORDER_DROP",
+            "target_windows": 6,
+            "eligible_targets": 6,
+            "detected": true,
+            "matched_windows": 1,
+            "direction_correct_windows": 1,
+            "first_detected_window_utc": "2026-10-02T14:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D3",
+            "kind": "PAYMENT_SURGE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 3,
+            "direction_correct_windows": 3,
+            "first_detected_window_utc": "2026-10-02T16:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          }
+        ],
+        "status_counts": {
+          "NORMAL": 1406,
+          "INSUFFICIENT_CURRENT_VOLUME": 292,
+          "ALERT": 27,
+          "PARTIAL_OR_UNVERIFIED": 3
+        }
+      }
+    },
+    {
+      "policy": {
+        "version": "dev-h20-z3.5",
+        "history": 20,
+        "min_history": 10,
+        "z_threshold": 3.5,
+        "critical_z": 4.0,
+        "spike_pct": 100.0,
+        "drop_pct": 50.0,
+        "min_mean_orders": 3.0,
+        "min_mean_value_paise": 100000,
+        "min_payment_orders": 10,
+        "min_failed_orders": 3,
+        "payment_absolute_pct": 20.0,
+        "payment_critical_pct": 25.0,
+        "payment_delta_pp": 10.0,
+        "variance_epsilon": 1e-09
+      },
+      "metrics": {
+        "population": 1728,
+        "eligible": 1433,
+        "suppressed": 295,
+        "labelled": 12,
+        "eligible_labelled": 12,
+        "alerts": 19,
+        "tp": 6,
+        "fp": 13,
+        "fn_all": 6,
+        "fn_eligible": 6,
+        "fn_suppressed": 0,
+        "tn": 1408,
+        "precision": 0.3157894736842105,
+        "recall_all": 0.5,
+        "recall_eligible": 0.5,
+        "f1_all": 0.3870967741935484,
+        "fpr_eligible": 0.009148486980999296,
+        "incident_detection_rate": 1.0,
+        "eligible_incident_detection_rate": 1.0,
+        "direction_mismatches": 0,
+        "duplicate_alerts": 0,
+        "alert_duplication_rate": 0.0,
+        "incidents": [
+          {
+            "id": "D1",
+            "kind": "VALUE_SPIKE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 2,
+            "direction_correct_windows": 2,
+            "first_detected_window_utc": "2026-10-02T10:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D2",
+            "kind": "ORDER_DROP",
+            "target_windows": 6,
+            "eligible_targets": 6,
+            "detected": true,
+            "matched_windows": 1,
+            "direction_correct_windows": 1,
+            "first_detected_window_utc": "2026-10-02T14:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          },
+          {
+            "id": "D3",
+            "kind": "PAYMENT_SURGE",
+            "target_windows": 3,
+            "eligible_targets": 3,
+            "detected": true,
+            "matched_windows": 3,
+            "direction_correct_windows": 3,
+            "first_detected_window_utc": "2026-10-02T16:00:00+00:00",
+            "event_time_delay_to_window_end_seconds": 300
+          }
+        ],
+        "status_counts": {
+          "NORMAL": 1414,
+          "INSUFFICIENT_CURRENT_VOLUME": 292,
+          "ALERT": 19,
+          "PARTIAL_OR_UNVERIFIED": 3
+        }
+      }
+    }
+  ],
+  "heldout_labels_used_for_selection": false,
+  "overall_status": "PASS"
+}

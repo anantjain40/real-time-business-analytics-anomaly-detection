@@ -1,0 +1,29 @@
+{
+  "overall_status": "PASS",
+  "run_id": "11147a99e21d4efa9ab7657d7b6f7077",
+  "query_id": "0cbae111-ea63-4a7c-bc61-ea4b9e35d46a",
+  "execution_id": "6d21a459-abca-426a-997a-c5f076c46025",
+  "received": 339,
+  "last_batch_id": 15,
+  "commits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "snapshot_sha256": "9d9af7cca3981509d241d75d1aea8d562a06443cdc65a215e9f5d1aa0fe7a529",
+  "publisher_sha256": "969038e9468b35101b6d2b5fe44f880c12ad8e85c26067455493311c31d6c8c6",
+  "completed_at_utc": "2026-12-12T13:24:45.073543+00:00"
+}

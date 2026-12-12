@@ -1,0 +1,18 @@
+{
+  "overall_status": "PASS",
+  "run_id": "e26a21910d444f5b8847ff0355d3dfda",
+  "acknowledged": 447,
+  "chain": "fc5460528fbd0d76ac5a145e48f0609b5258e58f2adb815c431eb60b29f4e57b",
+  "metrics": {
+    "valid_orders": 447,
+    "successful_orders": 410,
+    "failed_orders": 37,
+    "ordered_quantity": 728,
+    "total_order_value_paise": 396767362,
+    "successful_value_paise": 385814223,
+    "failed_value_paise": 10953139
+  },
+  "elapsed_seconds": 89.83520499999577,
+  "stop_reason": "STOP_REQUEST",
+  "completed_at_utc": "2026-12-12T12:22:51.324145+00:00"
+}

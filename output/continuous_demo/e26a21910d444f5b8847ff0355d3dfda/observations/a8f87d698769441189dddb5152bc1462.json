@@ -1,0 +1,135 @@
+[
+  {
+    "generation": 1,
+    "received": 18,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:21:26.264219+00:00",
+    "observed_at_utc": "2026-12-12T12:21:28.940215+00:00"
+  },
+  {
+    "generation": 2,
+    "received": 43,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:21:30.410358+00:00",
+    "observed_at_utc": "2026-12-12T12:21:33.984683+00:00"
+  },
+  {
+    "generation": 3,
+    "received": 68,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:21:35.396582+00:00",
+    "observed_at_utc": "2026-12-12T12:21:38.968911+00:00"
+  },
+  {
+    "generation": 4,
+    "received": 93,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:21:40.276131+00:00",
+    "observed_at_utc": "2026-12-12T12:21:43.987063+00:00"
+  },
+  {
+    "generation": 5,
+    "received": 118,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:21:45.492328+00:00",
+    "observed_at_utc": "2026-12-12T12:21:48.975875+00:00"
+  },
+  {
+    "generation": 6,
+    "received": 142,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:21:50.487203+00:00",
+    "observed_at_utc": "2026-12-12T12:21:53.974728+00:00"
+  },
+  {
+    "generation": 7,
+    "received": 167,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:21:55.288509+00:00",
+    "observed_at_utc": "2026-12-12T12:21:58.968944+00:00"
+  },
+  {
+    "generation": 8,
+    "received": 192,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:22:00.326642+00:00",
+    "observed_at_utc": "2026-12-12T12:22:04.013814+00:00"
+  },
+  {
+    "generation": 9,
+    "received": 217,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:22:05.374051+00:00",
+    "observed_at_utc": "2026-12-12T12:22:08.955465+00:00"
+  },
+  {
+    "generation": 10,
+    "received": 242,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:22:10.199017+00:00",
+    "observed_at_utc": "2026-12-12T12:22:14.014787+00:00"
+  },
+  {
+    "generation": 11,
+    "received": 267,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:22:15.200345+00:00",
+    "observed_at_utc": "2026-12-12T12:22:19.000426+00:00"
+  },
+  {
+    "generation": 12,
+    "received": 292,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:22:20.231286+00:00",
+    "observed_at_utc": "2026-12-12T12:22:23.961603+00:00"
+  },
+  {
+    "generation": 13,
+    "received": 317,
+    "alert_count": 0,
+    "published_at_utc": "2026-12-12T12:22:25.247446+00:00",
+    "observed_at_utc": "2026-12-12T12:22:28.960904+00:00"
+  },
+  {
+    "generation": 14,
+    "received": 341,
+    "alert_count": 5,
+    "published_at_utc": "2026-12-12T12:22:30.275654+00:00",
+    "observed_at_utc": "2026-12-12T12:22:34.015231+00:00"
+  },
+  {
+    "generation": 15,
+    "received": 366,
+    "alert_count": 5,
+    "published_at_utc": "2026-12-12T12:22:35.310376+00:00",
+    "observed_at_utc": "2026-12-12T12:22:39.139446+00:00"
+  },
+  {
+    "generation": 16,
+    "received": 391,
+    "alert_count": 5,
+    "published_at_utc": "2026-12-12T12:22:40.339007+00:00",
+    "observed_at_utc": "2026-12-12T12:22:43.987522+00:00"
+  },
+  {
+    "generation": 17,
+    "received": 416,
+    "alert_count": 5,
+    "published_at_utc": "2026-12-12T12:22:45.337681+00:00",
+    "observed_at_utc": "2026-12-12T12:22:49.034618+00:00"
+  },
+  {
+    "generation": 18,
+    "received": 441,
+    "alert_count": 5,
+    "published_at_utc": "2026-12-12T12:22:50.165864+00:00",
+    "observed_at_utc": "2026-12-12T12:22:51.431285+00:00"
+  },
+  {
+    "generation": 19,
+    "received": 447,
+    "alert_count": 5,
+    "published_at_utc": "2026-12-12T12:22:55.680600+00:00",
+    "observed_at_utc": "2026-12-12T12:22:58.995657+00:00"
+  }
+]

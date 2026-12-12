@@ -1,0 +1,274 @@
+{
+  "project": 15,
+  "frozen_at_utc": "2026-12-11T14:34:05.904701+00:00",
+  "host_os": "Windows",
+  "windows_python": {
+    "version": "3.13.16",
+    "pip_version": "26.2.1",
+    "direct_dependency_count": 11,
+    "transitive_dependency_count": 61,
+    "total_dependency_count": 72,
+    "direct_dependencies": {
+      "kafka-python": "3.0.13",
+      "pandas": "3.1.1",
+      "streamlit": "1.68.0",
+      "numpy": "2.5.5",
+      "pyarrow": "26.0.1",
+      "plotly": "7.2.0",
+      "matplotlib": "3.11.2",
+      "python-dotenv": "1.2.4",
+      "pytest": "9.2.0",
+      "ipykernel": "7.4.0",
+      "nbformat": "5.11.1"
+    },
+    "all_dependencies": {
+      "kafka-python": "3.0.13",
+      "pandas": "3.1.1",
+      "streamlit": "1.68.0",
+      "numpy": "2.5.5",
+      "pyarrow": "26.0.1",
+      "altair": "6.4.0",
+      "anyio": "4.16.0",
+      "click": "8.5.1",
+      "itsdangerous": "2.2.0",
+      "pillow": "13.0.0",
+      "protobuf": "7.37.0",
+      "pydeck": "0.9.4",
+      "python-multipart": "0.0.34",
+      "requests": "2.34.2",
+      "charset-normalizer": "3.5.3",
+      "idna": "3.22",
+      "starlette": "1.10.0",
+      "typing-extensions": "4.16.0",
+      "urllib3": "2.8.0",
+      "uvicorn": "0.56.0",
+      "watchdog": "7.1.1",
+      "websockets": "17.4",
+      "plotly": "7.2.0",
+      "matplotlib": "3.11.2",
+      "python-dotenv": "1.2.4",
+      "pytest": "9.2.0",
+      "pluggy": "1.7.0",
+      "ipykernel": "7.4.0",
+      "nbformat": "5.11.1",
+      "certifi": "2026.11.20",
+      "colorama": "0.4.6",
+      "comm": "0.2.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "debugpy": "1.8.22",
+      "fastjsonschema": "2.22.3",
+      "fonttools": "4.69.1",
+      "h11": "0.16.0",
+      "iniconfig": "2.3.1",
+      "ipython": "9.19.1",
+      "prompt-toolkit": "3.0.53",
+      "ipython-pygments-lexers": "1.2.0",
+      "jedi": "0.20.2",
+      "parso": "0.8.8",
+      "jinja2": "3.1.6",
+      "jsonschema": "4.26.0",
+      "attrs": "26.1.0",
+      "jsonschema-specifications": "2025.9.1",
+      "jupyter-client": "8.10.0",
+      "jupyter-core": "5.9.1",
+      "kiwisolver": "1.5.1",
+      "markupsafe": "3.0.4",
+      "matplotlib-inline": "0.2.2",
+      "narwhals": "2.31.0",
+      "nest-asyncio2": "1.7.4",
+      "packaging": "26.4",
+      "platformdirs": "4.14.10",
+      "psutil": "7.2.2",
+      "pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "pyzmq": "27.3.0",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.9.1",
+      "stack-data": "0.6.3",
+      "asttokens": "3.0.2",
+      "executing": "2.3.0",
+      "tornado": "6.6.2",
+      "traitlets": "5.16.1",
+      "wcwidth": "0.9.6",
+      "pure-eval": "0.2.4",
+      "tzdata": "2026.6"
+    },
+    "requirements_sha256": "7d1d22529ef31db448976544dfbc0bbf3b635898d81cc874c20e7af3d9e79523",
+    "requirements_lock_sha256": "165fad714c18bb3a5a51bfe081bec91c46a7663ac83298888e54e54144d6d284",
+    "kernel_name": "real-time-business-analytics-anomaly-detection"
+  },
+  "linux_runtime": {
+    "verified_at_utc": "2026-12-11T14:33:46.688991+00:00",
+    "platform": "Linux / WSL2",
+    "linux_kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "docker_client_version": "29.10.1",
+    "docker_server_version": "29.10.1",
+    "docker_compose_version": "5.8.1",
+    "images": {
+      "kafka": {
+        "tag": "apache/kafka:4.1.2",
+        "image_id": "sha256:5cc2a2fd93fa2687b44015eee04fb2c3edd9e526bd64bf8bec5ff1e268772e0e",
+        "repository_digests": [
+          "apache/kafka@sha256:5cc2a2fd93fa2687b44015eee04fb2c3edd9e526bd64bf8bec5ff1e268772e0e"
+        ],
+        "os": "linux",
+        "architecture": "amd64",
+        "size_bytes": 674114954
+      },
+      "spark": {
+        "tag": "spark:4.0.4-scala2.13-java17-python3-ubuntu",
+        "image_id": "sha256:6680032a2c14b17eebb61264bf478891cd7f0f87e78e41689da2315846e02726",
+        "repository_digests": [
+          "spark@sha256:6680032a2c14b17eebb61264bf478891cd7f0f87e78e41689da2315846e02726"
+        ],
+        "os": "linux",
+        "architecture": "amd64",
+        "size_bytes": 2099831068
+      }
+    },
+    "kafka_version": "4.1.2",
+    "spark_version": "4.0.4",
+    "spark_python_version": "3.10.12",
+    "java_version": "17.0.20.1",
+    "scala_version": "2.13.16",
+    "spark_master": "local[2]",
+    "spark_driver_memory": "768m",
+    "spark_shuffle_partitions": 2,
+    "spark_session_timezone": "UTC",
+    "kafka_connector": "org.apache.spark:spark-sql-kafka-0-10_2.13:4.0.4",
+    "maven_artifact_count": 11,
+    "maven_artifacts_sha256": {
+      "com.google.code.findbugs_jsr305-3.0.0.jar": "bec0b24dcb23f9670172724826584802b80ae6cbdaba03bdebdef9327b962f6a",
+      "org.apache.commons_commons-pool2-2.12.0.jar": "6d3bd18df8410f3e31b031aca582cc109342358a62a2759ebd0c4cdf30d06f8b",
+      "org.apache.hadoop_hadoop-client-api-3.4.1.jar": "a964d4daa054c9615bbafb4553efbb140fa7fb9ac6f358a24393f183a5703438",
+      "org.apache.hadoop_hadoop-client-runtime-3.4.1.jar": "f6a800a159f918670db533606d33560d6c13b7e13f14eda493280ae33b9eeb2f",
+      "org.apache.kafka_kafka-clients-3.9.1.jar": "7568b998572d256f0b7bc0afdc1b7a2588b8b08415c62ce314c864a6851ae9d9",
+      "org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.4.jar": "b2f7b3a4fbf292b5bf10bd4dd6af301eded9c9985b16239b407401d66dbc8a25",
+      "org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.4.jar": "ae9817053af94a21992e948269eba1a50d511333cb51462865983abfbeea7f60",
+      "org.lz4_lz4-java-1.8.0.jar": "d74a3334fb35195009b338a951f918203d6bbca3d1d359033dc33edd1cadc9ef",
+      "org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar": "4eae6e68cf44e9f709970355590ae981883edf6484608d747376a56cbb285432",
+      "org.slf4j_slf4j-api-2.0.16.jar": "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a",
+      "org.xerial.snappy_snappy-java-1.1.10.7.jar": "4c766cb3f855415ee734b2392949a0b6f12a60879334a74518deaf6270d32e36"
+    },
+    "advertised_listeners": "INTERNAL://kafka:29092,EXTERNAL://127.0.0.1:9092",
+    "persistent_volumes": [
+      "project15-streaming_kafka-data",
+      "project15-streaming_spark-cache",
+      "project15-streaming_spark-state"
+    ],
+    "compose_sha256": "3748eecefa0b337281459083b3716ab3cddfd978a2ab9dae9622109399d89453",
+    "overall_status": "PASS"
+  },
+  "databricks_runtime": {
+    "edition": "Databricks Free Edition",
+    "python_version": "3.12.3",
+    "pyspark_client_version": "4.3.0.dev0",
+    "reported_spark_engine_version": "4.2.0",
+    "compute": "Serverless",
+    "sql_warehouse_size": "2XS",
+    "table": "workspace.default.project15_streaming_preflight",
+    "table_type": "Managed",
+    "storage_format": "Delta",
+    "transfer_format": "CSV",
+    "direct_parquet_upload": "FAILED_NOT_VERIFIED",
+    "analytical_rows": 2,
+    "sales_events": 4,
+    "total_revenue": 1000,
+    "average_order_value": 250,
+    "physical_data_files": 1,
+    "storage_size_bytes": 2412,
+    "notebook_code_cells": 3,
+    "notebook_outputs": 10,
+    "notebook_sha256": "0163dbc4eb078c36516775fe21527a1d597f4f4acbd8a4db352f5adfb4b76a29",
+    "version_policy": "Cloud-managed runtime; recorded separately from local dependency lock",
+    "overall_status": "PASS"
+  },
+  "architecture": {
+    "local_processing": "Kafka and Spark Structured Streaming",
+    "local_storage": "Native Linux Parquet",
+    "checkpoint_storage": "Native Linux Docker volume",
+    "dashboard": "Windows Streamlit",
+    "cloud_processing": "Bounded Databricks Delta snapshot",
+    "aws_integration": "Not included",
+    "technology_budget_inr": 0
+  },
+  "dependency_lock_policy": "No unverified upgrades or replacements after Phase 1",
+  "known_issues": [
+    {
+      "issue": "Windows PyArrow Code Integrity block",
+      "resolution": "Targeted diagnostics and repeated QA",
+      "limitation": "Future recurrence remains possible"
+    },
+    {
+      "issue": "Jupyter CLI WinError 4551",
+      "resolution": "KernelSpecManager API and notebook verification",
+      "limitation": "CLI launcher was not repaired"
+    },
+    {
+      "issue": "Kafka Python API configuration error",
+      "resolution": "bootstrap_timeout_ms and explicit byte serialization"
+    },
+    {
+      "issue": "Kafka metadata timeout",
+      "resolution": "Explicit IPv4 advertised listener"
+    },
+    {
+      "issue": "Windows-backed Spark filesystem permissions",
+      "resolution": "Native Linux volume and verified snapshot export"
+    },
+    {
+      "issue": "Databricks direct Parquet ingestion failure",
+      "resolution": "CSV transfer into managed Delta table",
+      "limitation": "Direct Parquet upload remains unverified"
+    }
+  ],
+  "evidence": {
+    "host_stability_round_1": {
+      "path": "output\\reports\\host_qa_retest_20261211_132550_round_1.json",
+      "sha256": "c30b475aee40f8fa3ac59456b88eb1ca9ed2f8927dd31900bea2b12db41a76ae"
+    },
+    "host_stability_round_2": {
+      "path": "output\\reports\\host_qa_retest_20261211_132550_round_2.json",
+      "sha256": "96431a809b3dac0123761b1c5f63a20c116d6ab5d2d6d6300374db195856683c"
+    },
+    "windows_freeze": {
+      "path": "output\\reports\\windows_dependency_freeze.json",
+      "sha256": "1fa9c9a8de681a777303630cde80a2ed07b2c859d31ea43797cf030ad0fa00cd"
+    },
+    "host_functional_qa": {
+      "path": "output\\reports\\host_functional_qa.json",
+      "sha256": "96431a809b3dac0123761b1c5f63a20c116d6ab5d2d6d6300374db195856683c"
+    },
+    "linux_freeze": {
+      "path": "output\\reports\\linux_runtime_freeze.json",
+      "sha256": "a16fca6e39f24ec796a5c255eac7875e9a929a4426c0c96cf220f7f5fd8436b7"
+    },
+    "kafka_integration": {
+      "path": "output\\reports\\kafka_preflight_0d0f1857b8a54a0a9f8bee2d5e690fa1.json",
+      "sha256": "f75c0b223899bcbae11ee81941a6c35fe884d7baa80d83543544c48e7934431c"
+    },
+    "streaming_stage1": {
+      "path": "output\\preflight_streaming\\85632f330e244cc1a1eae91fe40b2421\\stage1_report.json",
+      "sha256": "c0eb2418d6375ce176aae1c3bde4d0aca871b867f105dbd33f6f947d9f7645dd"
+    },
+    "streaming_stage2": {
+      "path": "output\\preflight_streaming\\85632f330e244cc1a1eae91fe40b2421\\stage2_report.json",
+      "sha256": "0cd73787c2a8372b797c0714fe541345eeab73d24425082fff8d049118911c81"
+    },
+    "independent_parquet_qa": {
+      "path": "output\\preflight_streaming\\85632f330e244cc1a1eae91fe40b2421\\independent_qa.json",
+      "sha256": "56a8283100f7642101aa49f3028262b6972b058e5891cce8a9e0c28572cf44b9"
+    },
+    "streamlit_http_qa": {
+      "path": "output\\reports\\streamlit_http_qa.json",
+      "sha256": "bce9eb04adcaeafe5696eb63089c2910e9239bde1f362eea71a5894dac4b314e"
+    },
+    "databricks_notebook": {
+      "path": "databricks\\environment_preflight.ipynb",
+      "sha256": "0163dbc4eb078c36516775fe21527a1d597f4f4acbd8a4db352f5adfb4b76a29"
+    }
+  },
+  "overall_status": "PASS"
+}

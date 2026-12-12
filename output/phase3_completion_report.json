@@ -1,0 +1,185 @@
+{
+  "project": 15,
+  "phase": 3,
+  "run_id": "7d5812a65dcf4f8b9463295b79d0ac0a",
+  "overall_status": "PASS",
+  "checks": {
+    "Frozen scenario contract and report identity": "PASS",
+    "Publication report hashes": "PASS",
+    "Bronze checkpoint report hashes": "PASS",
+    "Same checkpoint query, distinct execution IDs": "PASS",
+    "Kafka offset and input reconciliation": "PASS",
+    "Actual progress input accounting": "PASS",
+    "bronze exact snapshot fingerprints": "PASS",
+    "Every actual Bronze payload and Kafka position": "PASS",
+    "Independent validation of actual Kafka reliability events": "PASS",
+    "silver exact snapshot fingerprints": "PASS",
+    "Every Silver business field, timestamp and paise value": "PASS",
+    "Silver accounting and dedup state evidence": "PASS",
+    "Quarantine fingerprint and exact original bytes": "PASS",
+    "gold exact snapshot fingerprints": "PASS",
+    "Every Gold window and scope reconciled": "PASS",
+    "Scenario financial and quantity reconciliation": "PASS",
+    "Gold control isolation and zero late drops": "PASS",
+    "Frozen-policy actual Gold held-out metrics": "PASS",
+    "Frozen monitoring snapshot idempotence": "PASS",
+    "Phase 2 original artifact fingerprints": "PASS",
+    "Original bronze report and snapshot unchanged": "PASS",
+    "Original silver report and snapshot unchanged": "PASS",
+    "Original gold report and snapshot unchanged": "PASS",
+    "Frozen environment and 72 installed versions": "PASS",
+    "Frozen requirement files and Compose": "PASS",
+    "Dependency consistency": "PASS",
+    "Final source and policy unchanged": "PASS"
+  },
+  "checks_passed": 27,
+  "checks_failed": 0,
+  "source_sha256": "dba43ace7cac40937d03ac1af7824938d3b273004f77ff58a650c62cb8f88ce8",
+  "policy_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+  "scenario_pipeline_sha256": "953ea43c7681c3f7f2be64650917c2649d4542513b32dba395b5406da7fc0575",
+  "monitoring_snapshot_sha256": "0d77f364072675f44a6305103ec82b5d237c0c2909cc29c2ff82ff4da5600b4e",
+  "bronze_rows": 14937,
+  "silver_rows": 14934,
+  "duplicate_rows": 1,
+  "invalid_rows": 2,
+  "gold_rows": 6980,
+  "business_metrics": {
+    "valid_orders": 14934,
+    "successful_orders": 14097,
+    "failed_orders": 837,
+    "ordered_quantity": 24073,
+    "total_order_value_paise": 8080381015,
+    "successful_value_paise": 7635854774,
+    "failed_value_paise": 444526241
+  },
+  "heldout_metrics": {
+    "population": 1728,
+    "eligible": 1446,
+    "suppressed": 282,
+    "labelled": 12,
+    "eligible_labelled": 12,
+    "alerts": 22,
+    "tp": 5,
+    "fp": 17,
+    "fn_all": 7,
+    "fn_eligible": 7,
+    "fn_suppressed": 0,
+    "tn": 1417,
+    "precision": 0.22727272727272727,
+    "recall_all": 0.4166666666666667,
+    "recall_eligible": 0.4166666666666667,
+    "f1_all": 0.29411764705882354,
+    "fpr_eligible": 0.011854951185495118,
+    "incident_detection_rate": 0.6666666666666666,
+    "eligible_incident_detection_rate": 0.6666666666666666,
+    "direction_mismatches": 0,
+    "duplicate_alerts": 0,
+    "alert_duplication_rate": 0.0,
+    "incidents": [
+      {
+        "id": "H1",
+        "kind": "VALUE_SPIKE",
+        "target_windows": 3,
+        "eligible_targets": 3,
+        "detected": true,
+        "matched_windows": 2,
+        "direction_correct_windows": 2,
+        "first_detected_window_utc": "2026-10-04T10:00:00+00:00",
+        "event_time_delay_to_window_end_seconds": 300
+      },
+      {
+        "id": "H2",
+        "kind": "ORDER_DROP",
+        "target_windows": 6,
+        "eligible_targets": 6,
+        "detected": false,
+        "matched_windows": 0,
+        "direction_correct_windows": 0,
+        "first_detected_window_utc": null,
+        "event_time_delay_to_window_end_seconds": null
+      },
+      {
+        "id": "H3",
+        "kind": "PAYMENT_SURGE",
+        "target_windows": 3,
+        "eligible_targets": 3,
+        "detected": true,
+        "matched_windows": 3,
+        "direction_correct_windows": 3,
+        "first_detected_window_utc": "2026-10-05T16:00:00+00:00",
+        "event_time_delay_to_window_end_seconds": 300
+      }
+    ],
+    "status_counts": {
+      "NORMAL": 1424,
+      "INSUFFICIENT_CURRENT_VOLUME": 279,
+      "ALERT": 22,
+      "PARTIAL_OR_UNVERIFIED": 3
+    }
+  },
+  "all_scope_alerts": 290,
+  "performance": {
+    "ack_latency_ms": {
+      "median": 10.710700000345241,
+      "p95_nearest_rank": 13.520300002710428,
+      "maximum": 739.3369999990682
+    },
+    "publisher_sessions": [
+      {
+        "stage": 1,
+        "acknowledged": 100,
+        "elapsed_seconds": 5.045050900000206,
+        "effective_ack_rate": 19.821405567978694,
+        "target_rate": 20
+      },
+      {
+        "stage": 2,
+        "acknowledged": 14837,
+        "elapsed_seconds": 741.8873576999977,
+        "effective_ack_rate": 19.9989929010217,
+        "target_rate": 20
+      }
+    ],
+    "bronze_sessions": [
+      {
+        "stage": 1,
+        "input_rows": 100,
+        "elapsed_seconds": 11.500000854000973,
+        "producer_to_bronze_seconds": {
+          "min": 54.430543,
+          "median": 56.909818,
+          "max": 59.344719,
+          "negative_count": 0
+        },
+        "latency_note": "Includes deliberate broker backlog and restart pause; not live processing latency"
+      },
+      {
+        "stage": 2,
+        "input_rows": 14837,
+        "elapsed_seconds": 31.40668586400352,
+        "producer_to_bronze_seconds": {
+          "min": 54.430543,
+          "median": 440.28587949999996,
+          "max": 794.132923,
+          "negative_count": 0
+        },
+        "latency_note": "Includes deliberate broker backlog and restart pause; not live processing latency"
+      }
+    ],
+    "silver_validation_seconds": 19.744967566002742,
+    "silver_dedup_seconds": 5.728690789997927,
+    "gold_stage_seconds": [
+      7.6858869190000405,
+      3.2344505109977035
+    ],
+    "actual_gold_scoring_seconds": 1.6714453999957186,
+    "live_alert_delivery_latency_seconds": null,
+    "dashboard_refresh_latency_seconds": null
+  },
+  "limitations": [
+    "Controlled graceful stop and checkpoint restart; not arbitrary crash recovery.",
+    "Catch-up ingestion delay includes deliberate producer backlog and restart pause.",
+    "Actual injected historical replay is not a commercial live stream.",
+    "Dashboard live refresh and alert delivery latency remain pending Phase 4."
+  ]
+}

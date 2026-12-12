@@ -1,0 +1,162 @@
+{
+  "overall_status": "PASS",
+  "mode": "offline event-level replay reference; not Kafka/Spark scenario execution",
+  "policy": {
+    "version": "frozen-v1",
+    "history": 20,
+    "min_history": 10,
+    "z_threshold": 3.5,
+    "critical_z": 4.0,
+    "spike_pct": 100.0,
+    "drop_pct": 50.0,
+    "min_mean_orders": 3.0,
+    "min_mean_value_paise": 100000,
+    "min_payment_orders": 10,
+    "min_failed_orders": 3,
+    "payment_absolute_pct": 20.0,
+    "payment_critical_pct": 25.0,
+    "payment_delta_pp": 10.0,
+    "variance_epsilon": 1e-09
+  },
+  "policy_freeze_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+  "source_sha256": "dba43ace7cac40937d03ac1af7824938d3b273004f77ff58a650c62cb8f88ce8",
+  "metrics": {
+    "population": 1728,
+    "eligible": 1446,
+    "suppressed": 282,
+    "labelled": 12,
+    "eligible_labelled": 12,
+    "alerts": 22,
+    "tp": 5,
+    "fp": 17,
+    "fn_all": 7,
+    "fn_eligible": 7,
+    "fn_suppressed": 0,
+    "tn": 1417,
+    "precision": 0.22727272727272727,
+    "recall_all": 0.4166666666666667,
+    "recall_eligible": 0.4166666666666667,
+    "f1_all": 0.29411764705882354,
+    "fpr_eligible": 0.011854951185495118,
+    "incident_detection_rate": 0.6666666666666666,
+    "eligible_incident_detection_rate": 0.6666666666666666,
+    "direction_mismatches": 0,
+    "duplicate_alerts": 0,
+    "alert_duplication_rate": 0.0,
+    "incidents": [
+      {
+        "id": "H1",
+        "kind": "VALUE_SPIKE",
+        "target_windows": 3,
+        "eligible_targets": 3,
+        "detected": true,
+        "matched_windows": 2,
+        "direction_correct_windows": 2,
+        "first_detected_window_utc": "2026-10-04T10:00:00+00:00",
+        "event_time_delay_to_window_end_seconds": 300
+      },
+      {
+        "id": "H2",
+        "kind": "ORDER_DROP",
+        "target_windows": 6,
+        "eligible_targets": 6,
+        "detected": false,
+        "matched_windows": 0,
+        "direction_correct_windows": 0,
+        "first_detected_window_utc": null,
+        "event_time_delay_to_window_end_seconds": null
+      },
+      {
+        "id": "H3",
+        "kind": "PAYMENT_SURGE",
+        "target_windows": 3,
+        "eligible_targets": 3,
+        "detected": true,
+        "matched_windows": 3,
+        "direction_correct_windows": 3,
+        "first_detected_window_utc": "2026-10-05T16:00:00+00:00",
+        "event_time_delay_to_window_end_seconds": 300
+      }
+    ],
+    "status_counts": {
+      "NORMAL": 1424,
+      "INSUFFICIENT_CURRENT_VOLUME": 279,
+      "ALERT": 22,
+      "PARTIAL_OR_UNVERIFIED": 3
+    }
+  },
+  "payment_baseline": {
+    "population": 296,
+    "static_20_percent": {
+      "tp": 3,
+      "fp": 8,
+      "fn": 0,
+      "tn": 285,
+      "precision": 0.2727272727272727,
+      "recall": 1.0,
+      "f1": 0.42857142857142855,
+      "fpr": 0.027303754266211604
+    },
+    "rolling": {
+      "tp": 3,
+      "fp": 7,
+      "fn": 0,
+      "tn": 286,
+      "precision": 0.3,
+      "recall": 1.0,
+      "f1": 0.46153846153846156,
+      "fpr": 0.023890784982935155
+    }
+  },
+  "replay_counts": {
+    "D1": {
+      "original_events": 45,
+      "modified_events": 41,
+      "retained_events": 45
+    },
+    "D2": {
+      "original_events": 39,
+      "retained_events": 11,
+      "removed_events": 28
+    },
+    "D3": {
+      "original_events": 52,
+      "retained_events": 52,
+      "modified_events": 32
+    },
+    "H1": {
+      "original_events": 50,
+      "modified_events": 46,
+      "retained_events": 50
+    },
+    "H2": {
+      "original_events": 49,
+      "retained_events": 11,
+      "removed_events": 38
+    },
+    "H3": {
+      "original_events": 44,
+      "retained_events": 44,
+      "modified_events": 26
+    }
+  },
+  "reference_gold_rows": 6980,
+  "reference_kpis": {
+    "valid_orders": 14934,
+    "successful_orders": 14097,
+    "failed_orders": 837,
+    "ordered_quantity": 24073,
+    "total_order_value_paise": 8080381015,
+    "successful_value_paise": 7635854774,
+    "failed_value_paise": 444526241
+  },
+  "scoring_and_aggregation_wall_seconds": 1.8301005000030273,
+  "alert_generation_latency_seconds": null,
+  "window_finalization_latency_seconds": null,
+  "limitations": [
+    "Synthetic labels only; naturally unusual non-injected windows count as false positives under this definition.",
+    "Prior exploratory full-source run exists; held-out injected scenarios were not used for selection, but underlying source is not entirely unseen.",
+    "Event-time delay is measured to detected window end, not real wall-clock alert delivery.",
+    "Regional observations and non-target secondary effects are not separately labelled; evaluation is organization-wide."
+  ]
+}

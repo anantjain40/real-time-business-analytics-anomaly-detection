@@ -1,0 +1,16 @@
+{
+  "overall_status": "PASS",
+  "verified_at_utc": "2026-12-12T15:17:06.065472+00:00",
+  "sections": 36,
+  "code_cells": 17,
+  "total_cells": 54,
+  "outputs": 42,
+  "figures": 6,
+  "error_outputs": 0,
+  "source_sha256": "eb483837e30340c4fd0d4b63aea31460e7157eb65399b1bdedfbec21e7e52604",
+  "notebook_sha256": "b7d5cf4130e6725f52cbfb7790a95bc9f3c2a6519324e6e22d8b35ffb2a4167d",
+  "executive_qa_sha256": "6ab393d8759b863734ad017c5aec42dbcb48974c7983afd8d46b6cc6a719ead6",
+  "phase4_sha256": "e8db4e1b5d2e2df748156ddf84191191e483cbcfe7b7a1af3d3e5ad33a6f70a5",
+  "executive_report_sha256": "3d3f87faf9f08bf152c2940eea69d23427190b20f5d91795ac6acac154074895",
+  "verification_note": "Saved notebook outputs and consecutive execution counts verified; separate runtime evidence retained. No new Kafka, Spark or cloud execution."
+}

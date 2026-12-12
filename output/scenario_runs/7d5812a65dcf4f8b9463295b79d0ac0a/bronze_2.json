@@ -1,0 +1,890 @@
+{
+  "overall_status": "PASS",
+  "run_id": "7d5812a65dcf4f8b9463295b79d0ac0a",
+  "stage": 2,
+  "query_id": "10131056-4ff1-4c3a-a245-82962728597d",
+  "query_run_id": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+  "input_rows": 14837,
+  "committed_rows": 14937,
+  "starting_offsets": {
+    "sales-events": {
+      "1": 53,
+      "0": 47
+    }
+  },
+  "ending_offsets_exclusive": {
+    "sales-events": {
+      "1": 7526,
+      "0": 7511
+    }
+  },
+  "commits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "progress": [
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:15.297Z",
+      "batchId": 1,
+      "batchDuration": 9945,
+      "numInputRows": 999,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 100.4524886877828,
+      "durationMs": {
+        "addBatch": 7731,
+        "commitOffsets": 143,
+        "getBatch": 4,
+        "latestOffset": 1223,
+        "queryPlanning": 698,
+        "triggerExecution": 9935,
+        "walCommit": 98
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 94,
+              "1": 106
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 593,
+              "1": 606
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 999,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 100.4524886877828,
+          "metrics": {
+            "avgOffsetsBehindLatest": "6919.0",
+            "maxOffsetsBehindLatest": "6920",
+            "minOffsetsBehindLatest": "6918"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:25.303Z",
+      "batchId": 2,
+      "batchDuration": 1697,
+      "numInputRows": 999,
+      "inputRowsPerSecond": 99.84009594243453,
+      "processedRowsPerSecond": 588.6859163229228,
+      "durationMs": {
+        "addBatch": 1446,
+        "commitOffsets": 105,
+        "getBatch": 1,
+        "latestOffset": 2,
+        "queryPlanning": 28,
+        "triggerExecution": 1697,
+        "walCommit": 103
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 593,
+              "1": 606
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 1092,
+              "1": 1106
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 999,
+          "inputRowsPerSecond": 99.84009594243453,
+          "processedRowsPerSecond": 588.6859163229228,
+          "metrics": {
+            "avgOffsetsBehindLatest": "6419.5",
+            "maxOffsetsBehindLatest": "6420",
+            "minOffsetsBehindLatest": "6419"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:27.002Z",
+      "batchId": 3,
+      "batchDuration": 2609,
+      "numInputRows": 999,
+      "inputRowsPerSecond": 587.9929370217775,
+      "processedRowsPerSecond": 382.905327711767,
+      "durationMs": {
+        "addBatch": 2140,
+        "commitOffsets": 343,
+        "getBatch": 1,
+        "latestOffset": 1,
+        "queryPlanning": 23,
+        "triggerExecution": 2609,
+        "walCommit": 91
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 1092,
+              "1": 1106
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 1591,
+              "1": 1606
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 999,
+          "inputRowsPerSecond": 587.9929370217775,
+          "processedRowsPerSecond": 382.905327711767,
+          "metrics": {
+            "avgOffsetsBehindLatest": "5920.0",
+            "maxOffsetsBehindLatest": "5920",
+            "minOffsetsBehindLatest": "5920"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:29.617Z",
+      "batchId": 4,
+      "batchDuration": 1868,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 382.40917782026764,
+      "processedRowsPerSecond": 535.3319057815845,
+      "durationMs": {
+        "addBatch": 1402,
+        "commitOffsets": 119,
+        "getBatch": 3,
+        "latestOffset": 6,
+        "queryPlanning": 79,
+        "triggerExecution": 1868,
+        "walCommit": 239
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 1591,
+              "1": 1606
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 2091,
+              "1": 2106
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 382.40917782026764,
+          "processedRowsPerSecond": 535.3319057815845,
+          "metrics": {
+            "avgOffsetsBehindLatest": "5420.0",
+            "maxOffsetsBehindLatest": "5420",
+            "minOffsetsBehindLatest": "5420"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:31.488Z",
+      "batchId": 5,
+      "batchDuration": 1512,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 534.4735435595938,
+      "processedRowsPerSecond": 661.3756613756614,
+      "durationMs": {
+        "addBatch": 978,
+        "commitOffsets": 330,
+        "getBatch": 1,
+        "latestOffset": 4,
+        "queryPlanning": 44,
+        "triggerExecution": 1511,
+        "walCommit": 144
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 2091,
+              "1": 2106
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 2591,
+              "1": 2606
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 534.4735435595938,
+          "processedRowsPerSecond": 661.3756613756614,
+          "metrics": {
+            "avgOffsetsBehindLatest": "4920.0",
+            "maxOffsetsBehindLatest": "4920",
+            "minOffsetsBehindLatest": "4920"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:33.003Z",
+      "batchId": 6,
+      "batchDuration": 1566,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 660.0660066006601,
+      "processedRowsPerSecond": 638.5696040868454,
+      "durationMs": {
+        "addBatch": 937,
+        "commitOffsets": 160,
+        "getBatch": 3,
+        "latestOffset": 59,
+        "queryPlanning": 79,
+        "triggerExecution": 1565,
+        "walCommit": 311
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 2591,
+              "1": 2606
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 3091,
+              "1": 3106
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 660.0660066006601,
+          "processedRowsPerSecond": 638.5696040868454,
+          "metrics": {
+            "avgOffsetsBehindLatest": "4420.0",
+            "maxOffsetsBehindLatest": "4420",
+            "minOffsetsBehindLatest": "4420"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:34.571Z",
+      "batchId": 7,
+      "batchDuration": 1396,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 637.7551020408163,
+      "processedRowsPerSecond": 716.3323782234958,
+      "durationMs": {
+        "addBatch": 1034,
+        "commitOffsets": 172,
+        "getBatch": 1,
+        "latestOffset": 4,
+        "queryPlanning": 25,
+        "triggerExecution": 1396,
+        "walCommit": 137
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 3091,
+              "1": 3106
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 3591,
+              "1": 3606
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 637.7551020408163,
+          "processedRowsPerSecond": 716.3323782234958,
+          "metrics": {
+            "avgOffsetsBehindLatest": "3920.0",
+            "maxOffsetsBehindLatest": "3920",
+            "minOffsetsBehindLatest": "3920"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:35.969Z",
+      "batchId": 8,
+      "batchDuration": 1446,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 715.307582260372,
+      "processedRowsPerSecond": 691.5629322268327,
+      "durationMs": {
+        "addBatch": 1122,
+        "commitOffsets": 124,
+        "getBatch": 1,
+        "latestOffset": 3,
+        "queryPlanning": 31,
+        "triggerExecution": 1445,
+        "walCommit": 130
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 3591,
+              "1": 3606
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 4091,
+              "1": 4106
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 715.307582260372,
+          "processedRowsPerSecond": 691.5629322268327,
+          "metrics": {
+            "avgOffsetsBehindLatest": "3420.0",
+            "maxOffsetsBehindLatest": "3420",
+            "minOffsetsBehindLatest": "3420"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:37.417Z",
+      "batchId": 9,
+      "batchDuration": 1662,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 690.6077348066299,
+      "processedRowsPerSecond": 601.684717208183,
+      "durationMs": {
+        "addBatch": 1357,
+        "commitOffsets": 153,
+        "getBatch": 1,
+        "latestOffset": 5,
+        "queryPlanning": 32,
+        "triggerExecution": 1661,
+        "walCommit": 104
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 4091,
+              "1": 4106
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 4591,
+              "1": 4606
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 690.6077348066299,
+          "processedRowsPerSecond": 601.684717208183,
+          "metrics": {
+            "avgOffsetsBehindLatest": "2920.0",
+            "maxOffsetsBehindLatest": "2920",
+            "minOffsetsBehindLatest": "2920"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:39.081Z",
+      "batchId": 10,
+      "batchDuration": 1062,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 600.9615384615385,
+      "processedRowsPerSecond": 941.6195856873823,
+      "durationMs": {
+        "addBatch": 802,
+        "commitOffsets": 104,
+        "getBatch": 2,
+        "latestOffset": 3,
+        "queryPlanning": 19,
+        "triggerExecution": 1062,
+        "walCommit": 126
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 4591,
+              "1": 4606
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 5091,
+              "1": 5106
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 600.9615384615385,
+          "processedRowsPerSecond": 941.6195856873823,
+          "metrics": {
+            "avgOffsetsBehindLatest": "2420.0",
+            "maxOffsetsBehindLatest": "2420",
+            "minOffsetsBehindLatest": "2420"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:40.144Z",
+      "batchId": 11,
+      "batchDuration": 827,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 940.7337723424272,
+      "processedRowsPerSecond": 1209.1898428053205,
+      "durationMs": {
+        "addBatch": 617,
+        "commitOffsets": 93,
+        "getBatch": 1,
+        "latestOffset": 1,
+        "queryPlanning": 17,
+        "triggerExecution": 827,
+        "walCommit": 75
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 5091,
+              "1": 5106
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 5591,
+              "1": 5606
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 940.7337723424272,
+          "processedRowsPerSecond": 1209.1898428053205,
+          "metrics": {
+            "avgOffsetsBehindLatest": "1920.0",
+            "maxOffsetsBehindLatest": "1920",
+            "minOffsetsBehindLatest": "1920"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:40.973Z",
+      "batchId": 12,
+      "batchDuration": 1019,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 1206.2726176115802,
+      "processedRowsPerSecond": 981.3542688910698,
+      "durationMs": {
+        "addBatch": 765,
+        "commitOffsets": 152,
+        "getBatch": 1,
+        "latestOffset": 3,
+        "queryPlanning": 24,
+        "triggerExecution": 1019,
+        "walCommit": 66
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 5591,
+              "1": 5606
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 6091,
+              "1": 6106
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 1206.2726176115802,
+          "processedRowsPerSecond": 981.3542688910698,
+          "metrics": {
+            "avgOffsetsBehindLatest": "1420.0",
+            "maxOffsetsBehindLatest": "1420",
+            "minOffsetsBehindLatest": "1420"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:41.996Z",
+      "batchId": 13,
+      "batchDuration": 965,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 977.5171065493647,
+      "processedRowsPerSecond": 1036.2694300518135,
+      "durationMs": {
+        "addBatch": 673,
+        "commitOffsets": 124,
+        "getBatch": 2,
+        "latestOffset": 3,
+        "queryPlanning": 22,
+        "triggerExecution": 965,
+        "walCommit": 115
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 6091,
+              "1": 6106
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 6591,
+              "1": 6606
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 977.5171065493647,
+          "processedRowsPerSecond": 1036.2694300518135,
+          "metrics": {
+            "avgOffsetsBehindLatest": "920.0",
+            "maxOffsetsBehindLatest": "920",
+            "minOffsetsBehindLatest": "920"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:42.963Z",
+      "batchId": 14,
+      "batchDuration": 822,
+      "numInputRows": 1000,
+      "inputRowsPerSecond": 1034.126163391934,
+      "processedRowsPerSecond": 1216.54501216545,
+      "durationMs": {
+        "addBatch": 609,
+        "commitOffsets": 107,
+        "getBatch": 1,
+        "latestOffset": 2,
+        "queryPlanning": 31,
+        "triggerExecution": 822,
+        "walCommit": 68
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 6591,
+              "1": 6606
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7091,
+              "1": 7106
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 1000,
+          "inputRowsPerSecond": 1034.126163391934,
+          "processedRowsPerSecond": 1216.54501216545,
+          "metrics": {
+            "avgOffsetsBehindLatest": "420.0",
+            "maxOffsetsBehindLatest": "420",
+            "minOffsetsBehindLatest": "420"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "7b6782ac-99b6-4a0d-b23a-e0704368e802",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:51:43.787Z",
+      "batchId": 15,
+      "batchDuration": 1614,
+      "numInputRows": 840,
+      "inputRowsPerSecond": 1019.4174757281554,
+      "processedRowsPerSecond": 520.446096654275,
+      "durationMs": {
+        "addBatch": 1290,
+        "commitOffsets": 135,
+        "getBatch": 1,
+        "latestOffset": 2,
+        "queryPlanning": 44,
+        "triggerExecution": 1613,
+        "walCommit": 130
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7091,
+              "1": 7106
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511,
+              "1": 7526
+            }
+          },
+          "numInputRows": 840,
+          "inputRowsPerSecond": 1019.4174757281554,
+          "processedRowsPerSecond": 520.446096654275,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    }
+  ],
+  "elapsed_seconds": 31.40668586400352,
+  "mode": "availableNow checkpoint restart",
+  "producer_to_bronze_seconds": {
+    "min": 54.430543,
+    "median": 440.28587949999996,
+    "max": 794.132923,
+    "negative_count": 0
+  },
+  "latency_note": "Includes deliberate broker backlog and restart pause; not live processing latency"
+}

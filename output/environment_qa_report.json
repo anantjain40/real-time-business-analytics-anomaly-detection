@@ -1,0 +1,114 @@
+{
+  "project": 15,
+  "scope": "Phase 1 environment preflight",
+  "verified_at_utc": "2026-12-11T14:34:06.333843+00:00",
+  "checks": {
+    "Windows Python and 72 package versions": "PASS",
+    "Frozen dependency file integrity": "PASS",
+    "Windows functional QA evidence": "PASS",
+    "Both host stability QA rounds": "PASS",
+    "Docker, Linux and Maven freeze evidence": "PASS",
+    "Docker Compose configuration integrity": "PASS",
+    "Registered Jupyter kernel identity": "PASS",
+    "Kafka production and consumption": "PASS",
+    "Genuine Kafka-to-Spark streaming": "PASS",
+    "Checkpoint recovery": "PASS",
+    "Micro-batches and watermark reconciliation": "PASS",
+    "Independent Parquet and KPI reconciliation": "PASS",
+    "Streamlit HTTP server verification": "PASS",
+    "Databricks notebook and execution evidence": "PASS",
+    "Databricks runtime record consolidation": "PASS",
+    "Technical evidence fingerprinting": "PASS",
+    "Canonical dependency manifest creation": "PASS"
+  },
+  "checks_passed": 17,
+  "checks_failed": 0,
+  "windows_dependencies": 72,
+  "maven_dependencies": 11,
+  "docker_images": 2,
+  "streaming_input_records": 5,
+  "streaming_business_events": 4,
+  "micro_batches": 4,
+  "analytical_rows": 2,
+  "local_test_revenue": 1000,
+  "cloud_test_revenue": 1000,
+  "checkpoint_recovery": true,
+  "databricks_status": "PASS",
+  "dependency_manifest_sha256": "deb2ca4fcf6d9e14e9f39a429144f9db0c50e94151e50fe76f6caca86d06483c",
+  "evidence": {
+    "host_stability_round_1": {
+      "path": "output\\reports\\host_qa_retest_20261211_132550_round_1.json",
+      "sha256": "c30b475aee40f8fa3ac59456b88eb1ca9ed2f8927dd31900bea2b12db41a76ae"
+    },
+    "host_stability_round_2": {
+      "path": "output\\reports\\host_qa_retest_20261211_132550_round_2.json",
+      "sha256": "96431a809b3dac0123761b1c5f63a20c116d6ab5d2d6d6300374db195856683c"
+    },
+    "windows_freeze": {
+      "path": "output\\reports\\windows_dependency_freeze.json",
+      "sha256": "1fa9c9a8de681a777303630cde80a2ed07b2c859d31ea43797cf030ad0fa00cd"
+    },
+    "host_functional_qa": {
+      "path": "output\\reports\\host_functional_qa.json",
+      "sha256": "96431a809b3dac0123761b1c5f63a20c116d6ab5d2d6d6300374db195856683c"
+    },
+    "linux_freeze": {
+      "path": "output\\reports\\linux_runtime_freeze.json",
+      "sha256": "a16fca6e39f24ec796a5c255eac7875e9a929a4426c0c96cf220f7f5fd8436b7"
+    },
+    "kafka_integration": {
+      "path": "output\\reports\\kafka_preflight_0d0f1857b8a54a0a9f8bee2d5e690fa1.json",
+      "sha256": "f75c0b223899bcbae11ee81941a6c35fe884d7baa80d83543544c48e7934431c"
+    },
+    "streaming_stage1": {
+      "path": "output\\preflight_streaming\\85632f330e244cc1a1eae91fe40b2421\\stage1_report.json",
+      "sha256": "c0eb2418d6375ce176aae1c3bde4d0aca871b867f105dbd33f6f947d9f7645dd"
+    },
+    "streaming_stage2": {
+      "path": "output\\preflight_streaming\\85632f330e244cc1a1eae91fe40b2421\\stage2_report.json",
+      "sha256": "0cd73787c2a8372b797c0714fe541345eeab73d24425082fff8d049118911c81"
+    },
+    "independent_parquet_qa": {
+      "path": "output\\preflight_streaming\\85632f330e244cc1a1eae91fe40b2421\\independent_qa.json",
+      "sha256": "56a8283100f7642101aa49f3028262b6972b058e5891cce8a9e0c28572cf44b9"
+    },
+    "streamlit_http_qa": {
+      "path": "output\\reports\\streamlit_http_qa.json",
+      "sha256": "bce9eb04adcaeafe5696eb63089c2910e9239bde1f362eea71a5894dac4b314e"
+    },
+    "databricks_notebook": {
+      "path": "databricks\\environment_preflight.ipynb",
+      "sha256": "0163dbc4eb078c36516775fe21527a1d597f4f4acbd8a4db352f5adfb4b76a29"
+    }
+  },
+  "known_issues": [
+    {
+      "issue": "Windows PyArrow Code Integrity block",
+      "resolution": "Targeted diagnostics and repeated QA",
+      "limitation": "Future recurrence remains possible"
+    },
+    {
+      "issue": "Jupyter CLI WinError 4551",
+      "resolution": "KernelSpecManager API and notebook verification",
+      "limitation": "CLI launcher was not repaired"
+    },
+    {
+      "issue": "Kafka Python API configuration error",
+      "resolution": "bootstrap_timeout_ms and explicit byte serialization"
+    },
+    {
+      "issue": "Kafka metadata timeout",
+      "resolution": "Explicit IPv4 advertised listener"
+    },
+    {
+      "issue": "Windows-backed Spark filesystem permissions",
+      "resolution": "Native Linux volume and verified snapshot export"
+    },
+    {
+      "issue": "Databricks direct Parquet ingestion failure",
+      "resolution": "CSV transfer into managed Delta table",
+      "limitation": "Direct Parquet upload remains unverified"
+    }
+  ],
+  "overall_status": "PASS"
+}

@@ -1,0 +1,495 @@
+{
+  "overall_status": "PASS",
+  "run_id": "7d5812a65dcf4f8b9463295b79d0ac0a",
+  "source_sha256": "dba43ace7cac40937d03ac1af7824938d3b273004f77ff58a650c62cb8f88ce8",
+  "policy_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+  "plan_sha256": "2f203be54971e3166672012f2ab113bc3e142970411978431095054cdbd5e904",
+  "bronze_reports_sha256": {
+    "1": "e6004769b739fc0496b9dd0464edc1a15c7fb0bc30a20ea97a58afdb74d908d9",
+    "2": "d529586fdf338b3c9fb96a06b29c9f2199cb2decf2a11bb1ef18093e82607699"
+  },
+  "publish_reports_sha256": {
+    "1": "46ea85e274862254eb6640788d51dd3003626bfeb1f6c822bedf8480386a0948",
+    "2": "d6731ce2fdae7a3894cef1f93fafc5093bb28e0265d537b8543957966fbb8579"
+  },
+  "bronze_rows": 14937,
+  "silver_stats": {
+    "validation": {
+      "query_id": "39981155-82f5-4bd8-8058-32a66eca9728",
+      "query_run_id": "892c05ab-f8eb-4f99-b6b5-5b83337628fb",
+      "progress": [
+        {
+          "id": "39981155-82f5-4bd8-8058-32a66eca9728",
+          "runId": "892c05ab-f8eb-4f99-b6b5-5b83337628fb",
+          "name": "scenario_validate",
+          "timestamp": "2026-12-11T20:52:29.621Z",
+          "batchId": 0,
+          "batchDuration": 18838,
+          "numInputRows": 14937,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 792.9185688501964,
+          "durationMs": {
+            "addBatch": 17693,
+            "commitOffsets": 367,
+            "getBatch": 101,
+            "latestOffset": 134,
+            "queryPlanning": 248,
+            "triggerExecution": 18780,
+            "walCommit": 177
+          },
+          "stateOperators": [],
+          "sources": [
+            {
+              "description": "FileStreamSource[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+              "startOffset": null,
+              "endOffset": {
+                "logOffset": 0
+              },
+              "latestOffset": null,
+              "numInputRows": 14937,
+              "inputRowsPerSecond": 0.0,
+              "processedRowsPerSecond": 792.9185688501964
+            }
+          ],
+          "sink": {
+            "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_silver/classified]",
+            "numOutputRows": -1
+          }
+        }
+      ],
+      "commits": [
+        0
+      ],
+      "elapsed_seconds": 19.744967566002742,
+      "input_rows": 14937
+    },
+    "deduplication": {
+      "query_id": "1090f422-347e-4479-b8fa-f3419bef951c",
+      "query_run_id": "a7b8331e-13e9-47dc-928c-9b0fae0c942c",
+      "progress": [
+        {
+          "id": "1090f422-347e-4479-b8fa-f3419bef951c",
+          "runId": "a7b8331e-13e9-47dc-928c-9b0fae0c942c",
+          "name": "scenario_dedup",
+          "timestamp": "2026-12-11T20:52:49.513Z",
+          "batchId": 0,
+          "batchDuration": 5368,
+          "numInputRows": 14937,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 2782.6005961251863,
+          "durationMs": {
+            "addBatch": 4241,
+            "commitOffsets": 103,
+            "getBatch": 31,
+            "latestOffset": 128,
+            "queryPlanning": 732,
+            "triggerExecution": 5367,
+            "walCommit": 97
+          },
+          "stateOperators": [
+            {
+              "operatorName": "dedupe",
+              "numRowsTotal": 14934,
+              "numRowsUpdated": 14934,
+              "allUpdatesTimeMs": 1936,
+              "numRowsRemoved": 0,
+              "allRemovalsTimeMs": 1,
+              "commitTimeMs": 398,
+              "memoryUsedBytes": 3765136,
+              "numRowsDroppedByWatermark": 0,
+              "numShufflePartitions": 2,
+              "numStateStoreInstances": 2,
+              "customMetrics": {
+                "loadedMapCacheHitCount": 0,
+                "loadedMapCacheMissCount": 0,
+                "numDroppedDuplicateRows": 1,
+                "stateOnCurrentVersionSizeBytes": 3764848
+              }
+            }
+          ],
+          "sources": [
+            {
+              "description": "FileStreamSource[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_silver/classified]",
+              "startOffset": null,
+              "endOffset": {
+                "logOffset": 0
+              },
+              "latestOffset": null,
+              "numInputRows": 14937,
+              "inputRowsPerSecond": 0.0,
+              "processedRowsPerSecond": 2782.6005961251863
+            }
+          ],
+          "sink": {
+            "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_silver/silver]",
+            "numOutputRows": -1
+          }
+        }
+      ],
+      "commits": [
+        0
+      ],
+      "elapsed_seconds": 5.728690789997927,
+      "input_rows": 14937
+    },
+    "input_rows": 14937,
+    "valid_before_dedup": 14935,
+    "invalid_rows": 2,
+    "duplicate_rows": 1,
+    "silver_rows": 14934
+  },
+  "gold_stages": [
+    {
+      "label": "scenario_initial",
+      "query_id": "435cce70-a07e-4fa1-ba1c-b9d28853f590",
+      "query_run_id": "223ca296-37e3-4f4a-b0e6-69ae650d26b6",
+      "progress": [
+        {
+          "id": "435cce70-a07e-4fa1-ba1c-b9d28853f590",
+          "runId": "223ca296-37e3-4f4a-b0e6-69ae650d26b6",
+          "name": "project15_gold_scenario_initial",
+          "timestamp": "2026-12-11T20:53:06.131Z",
+          "batchId": 0,
+          "batchDuration": 4847,
+          "numInputRows": 14934,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 3081.081081081081,
+          "durationMs": {
+            "addBatch": 3805,
+            "commitOffsets": 197,
+            "getBatch": 14,
+            "latestOffset": 69,
+            "queryPlanning": 680,
+            "triggerExecution": 4846,
+            "walCommit": 69
+          },
+          "eventTime": {
+            "avg": "2026-10-03T11:14:40.025Z",
+            "max": "2026-10-05T23:57:04.000Z",
+            "min": "2026-10-01T00:00:26.000Z",
+            "watermark": "1970-01-01T00:00:00.000Z"
+          },
+          "stateOperators": [
+            {
+              "operatorName": "stateStoreSave",
+              "numRowsTotal": 6980,
+              "numRowsUpdated": 6980,
+              "allUpdatesTimeMs": 529,
+              "numRowsRemoved": 0,
+              "allRemovalsTimeMs": 506,
+              "commitTimeMs": 333,
+              "memoryUsedBytes": 1778616,
+              "numRowsDroppedByWatermark": 0,
+              "numShufflePartitions": 2,
+              "numStateStoreInstances": 2,
+              "customMetrics": {
+                "loadedMapCacheHitCount": 0,
+                "loadedMapCacheMissCount": 0,
+                "stateOnCurrentVersionSizeBytes": 1778328
+              }
+            }
+          ],
+          "sources": [
+            {
+              "description": "FileStreamSource[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_gold/input]",
+              "startOffset": null,
+              "endOffset": {
+                "logOffset": 0
+              },
+              "latestOffset": null,
+              "numInputRows": 14934,
+              "inputRowsPerSecond": 0.0,
+              "processedRowsPerSecond": 3081.081081081081
+            }
+          ],
+          "sink": {
+            "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_gold/gold]",
+            "numOutputRows": -1
+          }
+        },
+        {
+          "id": "435cce70-a07e-4fa1-ba1c-b9d28853f590",
+          "runId": "223ca296-37e3-4f4a-b0e6-69ae650d26b6",
+          "name": "project15_gold_scenario_initial",
+          "timestamp": "2026-12-11T20:53:10.982Z",
+          "batchId": 1,
+          "batchDuration": 2601,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "durationMs": {
+            "addBatch": 1714,
+            "commitOffsets": 148,
+            "getBatch": 2,
+            "latestOffset": 0,
+            "queryPlanning": 254,
+            "triggerExecution": 2601,
+            "walCommit": 409
+          },
+          "eventTime": {
+            "watermark": "2026-10-05T23:55:04.000Z"
+          },
+          "stateOperators": [
+            {
+              "operatorName": "stateStoreSave",
+              "numRowsTotal": 4,
+              "numRowsUpdated": 0,
+              "allUpdatesTimeMs": 24,
+              "numRowsRemoved": 6976,
+              "allRemovalsTimeMs": 487,
+              "commitTimeMs": 337,
+              "memoryUsedBytes": 1910040,
+              "numRowsDroppedByWatermark": 0,
+              "numShufflePartitions": 2,
+              "numStateStoreInstances": 2,
+              "customMetrics": {
+                "loadedMapCacheHitCount": 4,
+                "loadedMapCacheMissCount": 0,
+                "stateOnCurrentVersionSizeBytes": 131296
+              }
+            }
+          ],
+          "sources": [
+            {
+              "description": "FileStreamSource[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_gold/input]",
+              "startOffset": {
+                "logOffset": 0
+              },
+              "endOffset": {
+                "logOffset": 0
+              },
+              "latestOffset": null,
+              "numInputRows": 0,
+              "inputRowsPerSecond": 0.0,
+              "processedRowsPerSecond": 0.0
+            }
+          ],
+          "sink": {
+            "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_gold/gold]",
+            "numOutputRows": -1
+          }
+        }
+      ],
+      "commits": [
+        0,
+        1
+      ],
+      "input_rows": 14934,
+      "elapsed_seconds": 7.6858869190000405,
+      "watermark_dropped_state_rows": 0
+    },
+    {
+      "label": "scenario_flush",
+      "query_id": "435cce70-a07e-4fa1-ba1c-b9d28853f590",
+      "query_run_id": "6ba20f57-8fb8-4a13-aca4-d1da482818cf",
+      "progress": [
+        {
+          "id": "435cce70-a07e-4fa1-ba1c-b9d28853f590",
+          "runId": "6ba20f57-8fb8-4a13-aca4-d1da482818cf",
+          "name": "project15_gold_scenario_flush",
+          "timestamp": "2026-12-11T20:53:16.765Z",
+          "batchId": 2,
+          "batchDuration": 1809,
+          "numInputRows": 1,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.552791597567717,
+          "durationMs": {
+            "addBatch": 1416,
+            "commitOffsets": 143,
+            "getBatch": 11,
+            "latestOffset": 64,
+            "queryPlanning": 100,
+            "triggerExecution": 1809,
+            "walCommit": 69
+          },
+          "eventTime": {
+            "avg": "2026-10-06T00:03:00.000Z",
+            "max": "2026-10-06T00:03:00.000Z",
+            "min": "2026-10-06T00:03:00.000Z",
+            "watermark": "2026-10-05T23:55:04.000Z"
+          },
+          "stateOperators": [
+            {
+              "operatorName": "stateStoreSave",
+              "numRowsTotal": 5,
+              "numRowsUpdated": 1,
+              "allUpdatesTimeMs": 103,
+              "numRowsRemoved": 0,
+              "allRemovalsTimeMs": 142,
+              "commitTimeMs": 273,
+              "memoryUsedBytes": 67800,
+              "numRowsDroppedByWatermark": 0,
+              "numShufflePartitions": 2,
+              "numStateStoreInstances": 2,
+              "customMetrics": {
+                "loadedMapCacheHitCount": 2,
+                "loadedMapCacheMissCount": 2,
+                "stateOnCurrentVersionSizeBytes": 1624
+              }
+            }
+          ],
+          "sources": [
+            {
+              "description": "FileStreamSource[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_gold/input]",
+              "startOffset": {
+                "logOffset": 0
+              },
+              "endOffset": {
+                "logOffset": 1
+              },
+              "latestOffset": null,
+              "numInputRows": 1,
+              "inputRowsPerSecond": 0.0,
+              "processedRowsPerSecond": 0.552791597567717
+            }
+          ],
+          "sink": {
+            "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_gold/gold]",
+            "numOutputRows": -1
+          }
+        },
+        {
+          "id": "435cce70-a07e-4fa1-ba1c-b9d28853f590",
+          "runId": "6ba20f57-8fb8-4a13-aca4-d1da482818cf",
+          "name": "project15_gold_scenario_flush",
+          "timestamp": "2026-12-11T20:53:18.577Z",
+          "batchId": 3,
+          "batchDuration": 1290,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "durationMs": {
+            "addBatch": 964,
+            "commitOffsets": 143,
+            "getBatch": 0,
+            "latestOffset": 0,
+            "queryPlanning": 75,
+            "triggerExecution": 1290,
+            "walCommit": 99
+          },
+          "eventTime": {
+            "watermark": "2026-10-06T00:01:00.000Z"
+          },
+          "stateOperators": [
+            {
+              "operatorName": "stateStoreSave",
+              "numRowsTotal": 1,
+              "numRowsUpdated": 0,
+              "allUpdatesTimeMs": 24,
+              "numRowsRemoved": 4,
+              "allRemovalsTimeMs": 181,
+              "commitTimeMs": 317,
+              "memoryUsedBytes": 2368,
+              "numRowsDroppedByWatermark": 0,
+              "numShufflePartitions": 2,
+              "numStateStoreInstances": 2,
+              "customMetrics": {
+                "loadedMapCacheHitCount": 6,
+                "loadedMapCacheMissCount": 2,
+                "stateOnCurrentVersionSizeBytes": 568
+              }
+            }
+          ],
+          "sources": [
+            {
+              "description": "FileStreamSource[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_gold/input]",
+              "startOffset": {
+                "logOffset": 1
+              },
+              "endOffset": {
+                "logOffset": 1
+              },
+              "latestOffset": null,
+              "numInputRows": 0,
+              "inputRowsPerSecond": 0.0,
+              "processedRowsPerSecond": 0.0
+            }
+          ],
+          "sink": {
+            "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/scenario_gold/gold]",
+            "numOutputRows": -1
+          }
+        }
+      ],
+      "commits": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "input_rows": 1,
+      "elapsed_seconds": 3.2344505109977035,
+      "watermark_dropped_state_rows": 0
+    }
+  ],
+  "gold_rows": 6980,
+  "metrics": {
+    "valid_orders": 14934,
+    "successful_orders": 14097,
+    "failed_orders": 837,
+    "ordered_quantity": 24073,
+    "total_order_value_paise": 8080381015,
+    "successful_value_paise": 7635854774,
+    "failed_value_paise": 444526241
+  },
+  "quarantine_path": "lakehouse/quarantine/7d5812a65dcf4f8b9463295b79d0ac0a/records.jsonl",
+  "quarantine_sha256": "7d3c71fe83db8dd01d5264fd833154617fd5fbafdb44392b175376ec6514870e",
+  "snapshots": {
+    "bronze": {
+      "path": "lakehouse/bronze/7d5812a65dcf4f8b9463295b79d0ac0a",
+      "files": {
+        "part-00000-07ea7718-36d1-495e-89f0-359667d2c3e6-c000.snappy.parquet": "8daad9c4ae5fc4aafebc576b20e478ee64d393cc44d961d1302441fded18e11c",
+        "part-00000-0e77ffca-f134-41ae-ae91-14caca133687-c000.snappy.parquet": "3b1dd072c41598e36d87c85631501327317b6b5d816c1f6b1c35e3d3d1647a88",
+        "part-00000-1e0fa58f-de10-408c-a95a-db5bb0dec62f-c000.snappy.parquet": "4aff22de57b258ad20076e978ad680a7593075397889ff96745db0f2b50edb16",
+        "part-00000-227f7a85-8d64-444e-b0e5-b016967f672a-c000.snappy.parquet": "f85ab50dfccafe0af4a160e3b7bbad26ef5996c5cff671f51dc78a50382697c0",
+        "part-00000-2c5789c2-c379-4a35-b77f-1ebcd526c57a-c000.snappy.parquet": "4173403f430e094d104ffdae68df9fb3b4a8d0715ae42d03291e3efdec3ff1a8",
+        "part-00000-415b7058-93ec-4c7f-9418-c0facb804c0c-c000.snappy.parquet": "5acbb10e5fe5794d0ec86d87f84762de211c76a90be7602f98278a319f3e337c",
+        "part-00000-432a9ce0-910e-4512-81f6-44ea5bb1e975-c000.snappy.parquet": "7ff170076c15cf61b424062a17b07762be99b615d8cb09bcfa66346e156b5c46",
+        "part-00000-47447ea1-0811-4252-9108-ffb6eb806ce8-c000.snappy.parquet": "897c6f4207c5086746a726bf7cbfc8773cbb4f01be50e0a92bcfe7897a743adb",
+        "part-00000-5d3b7a4c-8407-4da2-b7f5-ead7b7d3797e-c000.snappy.parquet": "773a369701078131d3ea234e6c9014f741ff92e11f1d3eed514aed1c1866f265",
+        "part-00000-7c0d3a9e-d305-4e17-a393-6ba70e724946-c000.snappy.parquet": "d06c0972ca6d8e510224b152322ae4b23a17638c2c788c0a842a857bb9660ed0",
+        "part-00000-7fbdd93b-4524-4730-8d3a-b73b3ca1780f-c000.snappy.parquet": "3e4ce64edbf50de3fabf4cd5d5378195fe984836597f035c8bf5f4954ff48cc1",
+        "part-00000-82993308-0dd7-4c49-a1b1-b892247532c2-c000.snappy.parquet": "dc5a0ef91645c6c897c7c5a8ce6d391e00e8230aabef87dcfddc3d5bc3d3cd7c",
+        "part-00000-8ced32e9-d1f1-4bd0-ad92-a9deda217120-c000.snappy.parquet": "4f0cf8d2b9635decb3ed2800eeae0da84c22fc518efd51e6ba147589cd0e27fc",
+        "part-00000-bae67b12-9d13-4217-8e49-5ac6131cf576-c000.snappy.parquet": "a3a4c56be8bfdf19cfb9103a9662bfbfc4789e9c450c1b1b7e7c91174ca93957",
+        "part-00000-bfde859d-56b9-4ee9-929f-0d8520fc9a9f-c000.snappy.parquet": "004990c159d6f6596b1ca06e7d869ffd907465da9305783905eb0665582e2f86",
+        "part-00000-c21ab365-e19d-41c0-95b9-2d47209cf8bf-c000.snappy.parquet": "d9cb85a64ad89ef91359c8ae355933ab9d5cc5c3e6c1406e32dba4e8764ebebb",
+        "part-00001-1335b458-7613-4ec2-8430-0d2a450af553-c000.snappy.parquet": "202fb2ee2ea03d615f8f85ad97941b5b670ca83b4db5d4389b642c38b02fa884",
+        "part-00001-1b35705c-b287-43da-a43c-249d4f8cd911-c000.snappy.parquet": "a91aef51d8861014ff606d757aa85ba0754762885f2a94242d8d15898ec94830",
+        "part-00001-1cc7785f-b983-4601-a244-de6461fda3b8-c000.snappy.parquet": "e84fd532e5c27e3a5563e5e3541095fdd009b2195f05b9cc75765a3dec0224c0",
+        "part-00001-38b70f91-e9b4-495e-8048-c4710c86dd95-c000.snappy.parquet": "6ee210ce6097f07800cb4c5271374f9778ff0e8f3ea4d16c8c4a546c1dd8417f",
+        "part-00001-405ab0c6-9005-433c-8ca0-9eba03605467-c000.snappy.parquet": "3334bcb81e99e410e45ad226534403a75d63b9f585ad627a039994a7ff0c296e",
+        "part-00001-43990a1c-b48c-4e71-9c0e-19ffde782055-c000.snappy.parquet": "d49e02e4cf658bc9ac353d49349cff79a1251e7873b2c486405b4b7137840a98",
+        "part-00001-576b4090-4b4b-4947-8813-c51d3b45c630-c000.snappy.parquet": "4a91e641281dcaa08c910d166471c765614ef328d7cce95c19d58b15bab60f9f",
+        "part-00001-5ef9dfde-4fbb-47c0-8ead-6704f58e92eb-c000.snappy.parquet": "3f09e8816e7f0c0d86a4e2a8902e254135d6362221e56e4d9527d04bbdebb1ad",
+        "part-00001-908a58d0-ca09-4685-ae4a-8ee6ae02bbe9-c000.snappy.parquet": "36af9264aa1c6f267b04753064b578b5705c3b6cc66273a8bb6b8fd449f6568e",
+        "part-00001-a59bcbc6-5bf1-4a2d-b523-df8d1f552070-c000.snappy.parquet": "246ed29b9704d0c13e4cee49dedc5ffc9d51bc45ef917e5cc3fc170206018106",
+        "part-00001-ae91d0a2-8d62-4b69-954d-596f259413bb-c000.snappy.parquet": "3e678b7110b6778b4132992d0eaf97038f84c30e65c901b1356489049ab6745c",
+        "part-00001-c80d1665-9450-439a-b86d-4ea84b598ac2-c000.snappy.parquet": "0aed7d54d4a5a3958feb5ed1f562b697a9b8b1beb3d8750dac6c5a031c486421",
+        "part-00001-e7627055-b1a3-4d74-b9c9-8a421457bfaf-c000.snappy.parquet": "870d78d2d218fd056bd3ad4833ff492d57bb30f95c1f71f3a04848784e54ad07",
+        "part-00001-e8830c4c-d285-4fc3-b624-b99940bcea65-c000.snappy.parquet": "a175557a0520ddb587b23238c0d5acec822784a2cd8e9c7ba2ee6e8691b04b79",
+        "part-00001-f94541d8-0652-4cc0-854a-6394e2a8582b-c000.snappy.parquet": "fb9dec14bf2be1646fd69906505b8eaceced24fa216b06379b77fcb5b0053acc",
+        "part-00001-fc78482a-000e-499a-87ba-21447e046a9d-c000.snappy.parquet": "8ef707b0650faa13ed856f841e754f616c786788d9e18ac74390711627e1f8cb"
+      }
+    },
+    "silver": {
+      "path": "lakehouse/silver/7d5812a65dcf4f8b9463295b79d0ac0a",
+      "files": {
+        "part-00000-963ba4c4-357c-41f7-b6a1-b8576bf903e4-c000.snappy.parquet": "afa7c84f2dde5e697250e2dba14266eb88812b76a001f7ddee960534b5f33b95",
+        "part-00001-57913446-1041-48f2-ad23-5cfe83f4d435-c000.snappy.parquet": "d532deace4b538e16bfd7302abcc9201a9606ce8931b317deb69a2938a7bfbdd"
+      }
+    },
+    "gold": {
+      "path": "lakehouse/gold/7d5812a65dcf4f8b9463295b79d0ac0a",
+      "files": {
+        "part-00000-135d6016-9a24-4641-9412-cc0722bc85e1-c000.snappy.parquet": "3413f8530531a8769c57adee07e437ae2775539b830d073bdfaf80772b6a39f2",
+        "part-00000-8e1ffa0a-587e-4c24-993d-ac92133b41f6-c000.snappy.parquet": "3413f8530531a8769c57adee07e437ae2775539b830d073bdfaf80772b6a39f2",
+        "part-00000-d4bdb61f-e469-4739-b337-b7fed24f4c3c-c000.snappy.parquet": "97d2d343d6864b89cd1e871005c9f56ab18eae68e98b43dedb74be59a4e309fa",
+        "part-00000-ffb5b2aa-0cb5-4150-8ac5-5b0f46acd3a8-c000.snappy.parquet": "8fa59118cc80eafe53eeeb1f3c09ea8d9c67f124a10919035a2d19b7659a21ca",
+        "part-00001-49b1b4ca-9a60-4156-ad4c-4fe621c7fc63-c000.snappy.parquet": "f06fb1f0a262c444abfe5e4c1726b4acc03ad51bf31fcd3ecacc06cebc85bda0",
+        "part-00001-4eeed57e-3bec-4f23-adf6-8191f1643478-c000.snappy.parquet": "fbab6fd4c7772103427e16809059867b7d7cef1b654c8fd77941b283a3eb8e6c"
+      }
+    }
+  },
+  "completed_at_utc": "2026-12-11T20:53:20.988693+00:00"
+}

@@ -1,0 +1,1490 @@
+{
+  "overall_status": "PASS",
+  "run_id": "6d1a9bf8d7494568b7c8b9f6eac647f8",
+  "query_id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+  "execution_id": "73036beb-0b10-4141-9f0e-70b8cea57119",
+  "commits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "progress": [
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:58:00.183Z",
+      "batchId": 0,
+      "batchDuration": 2311,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "addBatch": 998,
+        "commitOffsets": 423,
+        "getBatch": 39,
+        "latestOffset": 85,
+        "queryPlanning": 665,
+        "triggerExecution": 2304,
+        "walCommit": 64
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": null,
+          "endOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:58:15.008Z",
+      "batchId": 1,
+      "batchDuration": 42,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 41,
+        "triggerExecution": 42
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:58:25.001Z",
+      "batchId": 1,
+      "batchDuration": 56,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 54,
+        "triggerExecution": 56
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:58:40.001Z",
+      "batchId": 1,
+      "batchDuration": 36,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 36,
+        "triggerExecution": 36
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:58:50.001Z",
+      "batchId": 1,
+      "batchDuration": 40,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 38,
+        "triggerExecution": 40
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:00.000Z",
+      "batchId": 1,
+      "batchDuration": 54,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 51,
+        "triggerExecution": 53
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:15.004Z",
+      "batchId": 1,
+      "batchDuration": 2887,
+      "numInputRows": 10,
+      "inputRowsPerSecond": 1.998800719568259,
+      "processedRowsPerSecond": 3.4638032559750607,
+      "durationMs": {
+        "addBatch": 2630,
+        "commitOffsets": 90,
+        "getBatch": 1,
+        "latestOffset": 61,
+        "queryPlanning": 27,
+        "triggerExecution": 2887,
+        "walCommit": 72
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7511
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7521
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7521
+            }
+          },
+          "numInputRows": 10,
+          "inputRowsPerSecond": 1.998800719568259,
+          "processedRowsPerSecond": 3.4638032559750607,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:20.002Z",
+      "batchId": 2,
+      "batchDuration": 884,
+      "numInputRows": 25,
+      "inputRowsPerSecond": 5.002000800320128,
+      "processedRowsPerSecond": 28.28054298642534,
+      "durationMs": {
+        "addBatch": 693,
+        "commitOffsets": 58,
+        "getBatch": 1,
+        "latestOffset": 37,
+        "queryPlanning": 14,
+        "triggerExecution": 884,
+        "walCommit": 76
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7521
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7546
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7546
+            }
+          },
+          "numInputRows": 25,
+          "inputRowsPerSecond": 5.002000800320128,
+          "processedRowsPerSecond": 28.28054298642534,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:25.000Z",
+      "batchId": 3,
+      "batchDuration": 921,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 4.801920768307323,
+      "processedRowsPerSecond": 26.0586319218241,
+      "durationMs": {
+        "addBatch": 761,
+        "commitOffsets": 57,
+        "getBatch": 0,
+        "latestOffset": 14,
+        "queryPlanning": 20,
+        "triggerExecution": 921,
+        "walCommit": 62
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7546
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7570
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7570
+            }
+          },
+          "numInputRows": 24,
+          "inputRowsPerSecond": 4.801920768307323,
+          "processedRowsPerSecond": 26.0586319218241,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:30.001Z",
+      "batchId": 4,
+      "batchDuration": 839,
+      "numInputRows": 25,
+      "inputRowsPerSecond": 4.999000199960007,
+      "processedRowsPerSecond": 29.797377830750897,
+      "durationMs": {
+        "addBatch": 680,
+        "commitOffsets": 64,
+        "getBatch": 0,
+        "latestOffset": 14,
+        "queryPlanning": 13,
+        "triggerExecution": 839,
+        "walCommit": 61
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7570
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7595
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7595
+            }
+          },
+          "numInputRows": 25,
+          "inputRowsPerSecond": 4.999000199960007,
+          "processedRowsPerSecond": 29.797377830750897,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:35.001Z",
+      "batchId": 5,
+      "batchDuration": -134,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 4.8,
+      "processedRowsPerSecond": 24000.0,
+      "durationMs": {
+        "addBatch": 0,
+        "commitOffsets": 64,
+        "getBatch": 0,
+        "latestOffset": 30,
+        "queryPlanning": 10,
+        "triggerExecution": 0,
+        "walCommit": 68
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7595
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7619
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7619
+            }
+          },
+          "numInputRows": 24,
+          "inputRowsPerSecond": 4.8,
+          "processedRowsPerSecond": 24000.0,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:40.001Z",
+      "batchId": 6,
+      "batchDuration": 1148,
+      "numInputRows": 29,
+      "inputRowsPerSecond": 5.8,
+      "processedRowsPerSecond": 25.26132404181185,
+      "durationMs": {
+        "addBatch": 892,
+        "commitOffsets": 51,
+        "getBatch": 1,
+        "latestOffset": 39,
+        "queryPlanning": 19,
+        "triggerExecution": 1148,
+        "walCommit": 138
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7619
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7648
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7648
+            }
+          },
+          "numInputRows": 29,
+          "inputRowsPerSecond": 5.8,
+          "processedRowsPerSecond": 25.26132404181185,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:45.004Z",
+      "batchId": 7,
+      "batchDuration": 945,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 4.797121726963821,
+      "processedRowsPerSecond": 25.3968253968254,
+      "durationMs": {
+        "addBatch": 737,
+        "commitOffsets": 93,
+        "getBatch": 1,
+        "latestOffset": 21,
+        "queryPlanning": 9,
+        "triggerExecution": 944,
+        "walCommit": 78
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7648
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7672
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7672
+            }
+          },
+          "numInputRows": 24,
+          "inputRowsPerSecond": 4.797121726963821,
+          "processedRowsPerSecond": 25.3968253968254,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:50.001Z",
+      "batchId": 8,
+      "batchDuration": 971,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 4.802881729037423,
+      "processedRowsPerSecond": 24.716786817713697,
+      "durationMs": {
+        "addBatch": 787,
+        "commitOffsets": 55,
+        "getBatch": 0,
+        "latestOffset": 39,
+        "queryPlanning": 12,
+        "triggerExecution": 971,
+        "walCommit": 73
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7672
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7696
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7696
+            }
+          },
+          "numInputRows": 24,
+          "inputRowsPerSecond": 4.802881729037423,
+          "processedRowsPerSecond": 24.716786817713697,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T06:59:55.001Z",
+      "batchId": 9,
+      "batchDuration": 878,
+      "numInputRows": 25,
+      "inputRowsPerSecond": 5.0,
+      "processedRowsPerSecond": 28.47380410022779,
+      "durationMs": {
+        "addBatch": 706,
+        "commitOffsets": 65,
+        "getBatch": 1,
+        "latestOffset": 34,
+        "queryPlanning": 9,
+        "triggerExecution": 878,
+        "walCommit": 57
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7696
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7721
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7721
+            }
+          },
+          "numInputRows": 25,
+          "inputRowsPerSecond": 5.0,
+          "processedRowsPerSecond": 28.47380410022779,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:00.001Z",
+      "batchId": 10,
+      "batchDuration": 1185,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 4.8,
+      "processedRowsPerSecond": 20.253164556962023,
+      "durationMs": {
+        "addBatch": 1001,
+        "commitOffsets": 85,
+        "getBatch": 1,
+        "latestOffset": 22,
+        "queryPlanning": 14,
+        "triggerExecution": 1185,
+        "walCommit": 58
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7721
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7745
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7745
+            }
+          },
+          "numInputRows": 24,
+          "inputRowsPerSecond": 4.8,
+          "processedRowsPerSecond": 20.253164556962023,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:05.001Z",
+      "batchId": 11,
+      "batchDuration": 1505,
+      "numInputRows": 25,
+      "inputRowsPerSecond": 5.0,
+      "processedRowsPerSecond": 16.611295681063122,
+      "durationMs": {
+        "addBatch": 1306,
+        "commitOffsets": 84,
+        "getBatch": 1,
+        "latestOffset": 30,
+        "queryPlanning": 9,
+        "triggerExecution": 1505,
+        "walCommit": 70
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7745
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7770
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7770
+            }
+          },
+          "numInputRows": 25,
+          "inputRowsPerSecond": 5.0,
+          "processedRowsPerSecond": 16.611295681063122,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:10.001Z",
+      "batchId": 12,
+      "batchDuration": 910,
+      "numInputRows": 28,
+      "inputRowsPerSecond": 5.6,
+      "processedRowsPerSecond": 30.769230769230766,
+      "durationMs": {
+        "addBatch": 755,
+        "commitOffsets": 46,
+        "getBatch": 1,
+        "latestOffset": 24,
+        "queryPlanning": 11,
+        "triggerExecution": 910,
+        "walCommit": 67
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7770
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7798
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7798
+            }
+          },
+          "numInputRows": 28,
+          "inputRowsPerSecond": 5.6,
+          "processedRowsPerSecond": 30.769230769230766,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:15.001Z",
+      "batchId": 13,
+      "batchDuration": 1213,
+      "numInputRows": 25,
+      "inputRowsPerSecond": 5.0,
+      "processedRowsPerSecond": 20.61005770816158,
+      "durationMs": {
+        "addBatch": 1022,
+        "commitOffsets": 64,
+        "getBatch": 0,
+        "latestOffset": 34,
+        "queryPlanning": 9,
+        "triggerExecution": 1213,
+        "walCommit": 79
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7798
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7823
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7823
+            }
+          },
+          "numInputRows": 25,
+          "inputRowsPerSecond": 5.0,
+          "processedRowsPerSecond": 20.61005770816158,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:20.001Z",
+      "batchId": 14,
+      "batchDuration": 1091,
+      "numInputRows": 23,
+      "inputRowsPerSecond": 4.6,
+      "processedRowsPerSecond": 21.081576535288725,
+      "durationMs": {
+        "addBatch": 921,
+        "commitOffsets": 65,
+        "getBatch": 0,
+        "latestOffset": 30,
+        "queryPlanning": 9,
+        "triggerExecution": 1091,
+        "walCommit": 61
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7823
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7846
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7846
+            }
+          },
+          "numInputRows": 23,
+          "inputRowsPerSecond": 4.6,
+          "processedRowsPerSecond": 21.081576535288725,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:25.000Z",
+      "batchId": 15,
+      "batchDuration": 943,
+      "numInputRows": 25,
+      "inputRowsPerSecond": 5.001000200040008,
+      "processedRowsPerSecond": 26.511134676564158,
+      "durationMs": {
+        "addBatch": 788,
+        "commitOffsets": 58,
+        "getBatch": 0,
+        "latestOffset": 17,
+        "queryPlanning": 9,
+        "triggerExecution": 943,
+        "walCommit": 66
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7846
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7871
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7871
+            }
+          },
+          "numInputRows": 25,
+          "inputRowsPerSecond": 5.001000200040008,
+          "processedRowsPerSecond": 26.511134676564158,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:30.001Z",
+      "batchId": 16,
+      "batchDuration": 1097,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 4.799040191961607,
+      "processedRowsPerSecond": 21.877848678213308,
+      "durationMs": {
+        "addBatch": 890,
+        "commitOffsets": 86,
+        "getBatch": 0,
+        "latestOffset": 32,
+        "queryPlanning": 7,
+        "triggerExecution": 1097,
+        "walCommit": 76
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7871
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7895
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7895
+            }
+          },
+          "numInputRows": 24,
+          "inputRowsPerSecond": 4.799040191961607,
+          "processedRowsPerSecond": 21.877848678213308,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:35.001Z",
+      "batchId": 17,
+      "batchDuration": 940,
+      "numInputRows": 25,
+      "inputRowsPerSecond": 5.0,
+      "processedRowsPerSecond": 26.595744680851066,
+      "durationMs": {
+        "addBatch": 763,
+        "commitOffsets": 75,
+        "getBatch": 1,
+        "latestOffset": 32,
+        "queryPlanning": 7,
+        "triggerExecution": 940,
+        "walCommit": 59
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7895
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7920
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7920
+            }
+          },
+          "numInputRows": 25,
+          "inputRowsPerSecond": 5.0,
+          "processedRowsPerSecond": 26.595744680851066,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:40.001Z",
+      "batchId": 18,
+      "batchDuration": 1125,
+      "numInputRows": 28,
+      "inputRowsPerSecond": 5.6,
+      "processedRowsPerSecond": 24.88888888888889,
+      "durationMs": {
+        "addBatch": 962,
+        "commitOffsets": 43,
+        "getBatch": 1,
+        "latestOffset": 29,
+        "queryPlanning": 8,
+        "triggerExecution": 1125,
+        "walCommit": 79
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7920
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7948
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7948
+            }
+          },
+          "numInputRows": 28,
+          "inputRowsPerSecond": 5.6,
+          "processedRowsPerSecond": 24.88888888888889,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:45.001Z",
+      "batchId": 19,
+      "batchDuration": 1246,
+      "numInputRows": 25,
+      "inputRowsPerSecond": 5.0,
+      "processedRowsPerSecond": 20.064205457463885,
+      "durationMs": {
+        "addBatch": 1054,
+        "commitOffsets": 56,
+        "getBatch": 1,
+        "latestOffset": 29,
+        "queryPlanning": 9,
+        "triggerExecution": 1246,
+        "walCommit": 93
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7948
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7973
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7973
+            }
+          },
+          "numInputRows": 25,
+          "inputRowsPerSecond": 5.0,
+          "processedRowsPerSecond": 20.064205457463885,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:50.002Z",
+      "batchId": 20,
+      "batchDuration": 1403,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 4.799040191961607,
+      "processedRowsPerSecond": 17.106200997861723,
+      "durationMs": {
+        "addBatch": 1171,
+        "commitOffsets": 86,
+        "getBatch": 0,
+        "latestOffset": 31,
+        "queryPlanning": 8,
+        "triggerExecution": 1403,
+        "walCommit": 101
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7973
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 7997
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 7997
+            }
+          },
+          "numInputRows": 24,
+          "inputRowsPerSecond": 4.799040191961607,
+          "processedRowsPerSecond": 17.106200997861723,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:00:55.001Z",
+      "batchId": 21,
+      "batchDuration": 1034,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 4.800960192038408,
+      "processedRowsPerSecond": 23.21083172147002,
+      "durationMs": {
+        "addBatch": 867,
+        "commitOffsets": 84,
+        "getBatch": 0,
+        "latestOffset": 16,
+        "queryPlanning": 8,
+        "triggerExecution": 1034,
+        "walCommit": 54
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 7997
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 8021
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 8021
+            }
+          },
+          "numInputRows": 24,
+          "inputRowsPerSecond": 4.800960192038408,
+          "processedRowsPerSecond": 23.21083172147002,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "a607991f-1caa-4fbd-aa5e-34b01142e5f3",
+      "runId": "73036beb-0b10-4141-9f0e-70b8cea57119",
+      "name": null,
+      "timestamp": "2026-12-12T07:01:00.002Z",
+      "batchId": 22,
+      "batchDuration": 1675,
+      "numInputRows": 17,
+      "inputRowsPerSecond": 3.3993201359728054,
+      "processedRowsPerSecond": 10.149253731343283,
+      "durationMs": {
+        "addBatch": 1493,
+        "commitOffsets": 47,
+        "getBatch": 1,
+        "latestOffset": 21,
+        "queryPlanning": 15,
+        "triggerExecution": 1675,
+        "walCommit": 92
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0]]",
+          "startOffset": {
+            "sales-events": {
+              "0": 8021
+            }
+          },
+          "endOffset": {
+            "sales-events": {
+              "0": 8038
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 8038
+            }
+          },
+          "numInputRows": 17,
+          "inputRowsPerSecond": 3.3993201359728054,
+          "processedRowsPerSecond": 10.149253731343283,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "ForeachBatchSink",
+        "numOutputRows": -1
+      }
+    }
+  ],
+  "completed_at_utc": "2026-12-12T07:01:05.155414+00:00",
+  "snapshot_sha256": "79ba2bd97df766e6bd83b20ec477f95108caf9fe0ee3ad0ed5b27c37d0c8fc40"
+}

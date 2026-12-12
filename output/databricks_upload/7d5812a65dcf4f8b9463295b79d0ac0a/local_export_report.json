@@ -1,0 +1,39 @@
+{
+  "run_id": "7d5812a65dcf4f8b9463295b79d0ac0a",
+  "overall_status": "PASS",
+  "phase3_report_sha256": "7379bf0b016819b006b1a98e132eb9da8efc9e6298700b157eb59d0ea7d0dd69",
+  "scenario_pipeline_sha256": "953ea43c7681c3f7f2be64650917c2649d4542513b32dba395b5406da7fc0575",
+  "source_sha256": "dba43ace7cac40937d03ac1af7824938d3b273004f77ff58a650c62cb8f88ce8",
+  "policy_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3",
+  "business_metrics": {
+    "valid_orders": 14934,
+    "successful_orders": 14097,
+    "failed_orders": 837,
+    "ordered_quantity": 24073,
+    "total_order_value_paise": 8080381015,
+    "successful_value_paise": 7635854774,
+    "failed_value_paise": 444526241
+  },
+  "files": [
+    {
+      "layer": "bronze",
+      "rows": 14937,
+      "rowset_sha256": "977b95edf885440ca1c4cbc7d5fbc0168ba4f36783bbbddf9aeb10970b077a15",
+      "file_sha256": "646800020e46153906a8557a5116c6020436af579f143fd347b3e326983702c3"
+    },
+    {
+      "layer": "silver",
+      "rows": 14934,
+      "rowset_sha256": "2f7642bfce4e6a66540b56e6de4ca5f7b349c8db12e8dbcef06da91e566c4066",
+      "file_sha256": "ba1f0a91b8ac1c9fbc4d815aaf94203cc6a9babc1adad9180c358faac885959b"
+    },
+    {
+      "layer": "gold",
+      "rows": 6980,
+      "rowset_sha256": "088e0c210a9c111919c6e4f72cbc74d741b3031b6eb93659e595bca92912a05c",
+      "file_sha256": "4cd77a44c18ee60226bd989e8772643035bb8ebca7155a94b899f55e3cf2a100"
+    }
+  ],
+  "manifest_sha256": "5256f39e6144f32c6b9403f7c201d3b8ff535abaeba60cfa4ede4c399ee63cdb",
+  "notes": "Derived CSV transfer of committed snapshots; Bronze raw_json is reconstructed from original binary bytes in Databricks."
+}

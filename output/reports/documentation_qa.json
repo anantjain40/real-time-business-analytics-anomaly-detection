@@ -1,0 +1,19 @@
+{
+  "overall_status": "PASS",
+  "verified_at_utc": "2026-12-12T16:03:53.664802+00:00",
+  "integrated_qa_sha256": "15636d2eaf20b2921357590b2b0d3fe13963ee6442353a3d849b6dfdc95f2b49",
+  "upstream_files_verified": 155,
+  "documentation_sha256": {
+    "README.md": "ea6a4663720201d10f03fda5765a102551720abc1505dfa456f00c21f80e98c3",
+    "docs/architecture.md": "df072508edbc947308ac6db83ef8f76fa638d3e118eb38e9426aa92beae71241",
+    "docs/databricks_workflow.md": "642e3350e69efd87eebfa571dd3b27fde91e978f93f173934ad9393b7f7586ac",
+    "docs/evaluation_methodology.md": "1ce15c8b7aef00d23c7db5426e5526e8e66fbd5ca2cc8d4289f70ff93933f31d",
+    "docs/images/continuous_live.png": "b63f361467b1995097a6fd59e3b7f936524f79cabb656fb65201a38f8205660e",
+    "docs/images/launcher_stopped.png": "2823c37375ca6b823a1adaf905bcab2976862885c5fc8bdece5abd81da2193db",
+    "docs/images/value_spike.png": "1222c53f0a7a684362424e02feb768edd544e12e5a16015815b362ab2640cb61",
+    "docs/pipeline_runbook.md": "3b99ae335acadcbada31fd4a0ae37884eecdba0732fd0b6d159e5595c8e213c4"
+  },
+  "local_links_verified": 14,
+  "readme_words": 1965,
+  "publication_privacy_review": "PENDING STEP 5.8"
+}

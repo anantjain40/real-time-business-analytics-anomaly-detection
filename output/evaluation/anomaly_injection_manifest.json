@@ -1,0 +1,117 @@
+{
+  "scenarios": [
+    {
+      "id": "D1",
+      "split": "development",
+      "start": 1790935200,
+      "end": 1790936100,
+      "scope": "ALL",
+      "kind": "VALUE_SPIKE",
+      "intensity": 5,
+      "targets": {
+        "successful_value_paise": "SPIKE"
+      }
+    },
+    {
+      "id": "D2",
+      "split": "development",
+      "start": 1790949600,
+      "end": 1790950500,
+      "scope": "ALL",
+      "kind": "ORDER_DROP",
+      "intensity": 4,
+      "targets": {
+        "valid_orders": "DROP",
+        "successful_value_paise": "DROP"
+      }
+    },
+    {
+      "id": "D3",
+      "split": "development",
+      "start": 1790956800,
+      "end": 1790957700,
+      "scope": "ALL",
+      "kind": "PAYMENT_SURGE",
+      "intensity": 3,
+      "targets": {
+        "payment_failure_rate_pct": "SPIKE"
+      }
+    },
+    {
+      "id": "H1",
+      "split": "heldout",
+      "start": 1791108000,
+      "end": 1791108900,
+      "scope": "ALL",
+      "kind": "VALUE_SPIKE",
+      "intensity": 4,
+      "targets": {
+        "successful_value_paise": "SPIKE"
+      }
+    },
+    {
+      "id": "H2",
+      "split": "heldout",
+      "start": 1791208800,
+      "end": 1791209700,
+      "scope": "ALL",
+      "kind": "ORDER_DROP",
+      "intensity": 5,
+      "targets": {
+        "valid_orders": "DROP",
+        "successful_value_paise": "DROP"
+      }
+    },
+    {
+      "id": "H3",
+      "split": "heldout",
+      "start": 1791216000,
+      "end": 1791216900,
+      "scope": "ALL",
+      "kind": "PAYMENT_SURGE",
+      "intensity": 3,
+      "targets": {
+        "payment_failure_rate_pct": "SPIKE"
+      }
+    }
+  ],
+  "counts": {
+    "D1": {
+      "original_events": 45,
+      "modified_events": 41,
+      "retained_events": 45
+    },
+    "D2": {
+      "original_events": 39,
+      "retained_events": 11,
+      "removed_events": 28
+    },
+    "D3": {
+      "original_events": 52,
+      "retained_events": 52,
+      "modified_events": 32
+    },
+    "H1": {
+      "original_events": 50,
+      "modified_events": 46,
+      "retained_events": 50
+    },
+    "H2": {
+      "original_events": 49,
+      "retained_events": 11,
+      "removed_events": 38
+    },
+    "H3": {
+      "original_events": 44,
+      "retained_events": 44,
+      "modified_events": 26
+    }
+  },
+  "source_rows": 15000,
+  "replay_rows": 14934,
+  "source_sha256": "dba43ace7cac40937d03ac1af7824938d3b273004f77ff58a650c62cb8f88ce8",
+  "replay_plan_sha256": "2f203be54971e3166672012f2ab113bc3e142970411978431095054cdbd5e904",
+  "injection_policy": "Whole aligned 5-minute windows. Spike scales all successful order monetary fields; drop retains every nth order; payment flips successful orders at two of every three positions. No labels in replay payload.",
+  "evaluation_scope": "ALL only; regional scores are diagnostic",
+  "policy_freeze_sha256": "a690a1fc1e28511b2da49d24fe16a5120ab8077fb2e995a3393fe72dfa4a11c3"
+}

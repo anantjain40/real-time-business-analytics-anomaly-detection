@@ -1,0 +1,86 @@
+{
+  "overall_status": "PASS",
+  "run_id": "7d5812a65dcf4f8b9463295b79d0ac0a",
+  "stage": 1,
+  "query_id": "10131056-4ff1-4c3a-a245-82962728597d",
+  "query_run_id": "3742e210-1e13-497f-9850-56dfcfbc4193",
+  "input_rows": 100,
+  "committed_rows": 100,
+  "starting_offsets": {
+    "sales-events": {
+      "1": 53,
+      "0": 47
+    }
+  },
+  "ending_offsets_exclusive": {
+    "sales-events": {
+      "1": 106,
+      "0": 94
+    }
+  },
+  "commits": [
+    0
+  ],
+  "progress": [
+    {
+      "id": "10131056-4ff1-4c3a-a245-82962728597d",
+      "runId": "3742e210-1e13-497f-9850-56dfcfbc4193",
+      "name": "project15_scenario_bronze",
+      "timestamp": "2026-12-11T20:37:20.683Z",
+      "batchId": 0,
+      "batchDuration": 10317,
+      "numInputRows": 100,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 9.69274013763691,
+      "durationMs": {
+        "addBatch": 7550,
+        "commitOffsets": 588,
+        "getBatch": 27,
+        "latestOffset": 1256,
+        "queryPlanning": 750,
+        "triggerExecution": 10297,
+        "walCommit": 80
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "KafkaV2[Assign[sales-events-0, sales-events-1]]",
+          "startOffset": null,
+          "endOffset": {
+            "sales-events": {
+              "0": 94,
+              "1": 106
+            }
+          },
+          "latestOffset": {
+            "sales-events": {
+              "0": 94,
+              "1": 106
+            }
+          },
+          "numInputRows": 100,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 9.69274013763691,
+          "metrics": {
+            "avgOffsetsBehindLatest": "0.0",
+            "maxOffsetsBehindLatest": "0",
+            "minOffsetsBehindLatest": "0"
+          }
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/stream-state/business/7d5812a65dcf4f8b9463295b79d0ac0a/bronze]",
+        "numOutputRows": -1
+      }
+    }
+  ],
+  "elapsed_seconds": 11.500000854000973,
+  "mode": "controlled stop after catch-up",
+  "producer_to_bronze_seconds": {
+    "min": 54.430543,
+    "median": 56.909818,
+    "max": 59.344719,
+    "negative_count": 0
+  },
+  "latency_note": "Includes deliberate broker backlog and restart pause; not live processing latency"
+}
